@@ -1,4 +1,4 @@
-## KsMf is a Modular Microframework for create minimalistic web application or REST API.
+KsMf is a Modular Microframework for create minimalistic web application or REST API.
 
 * [Project Skeleton](https://github.com/ameksike/ksmf/wiki/Project-Skeleton)
 * [Modules](https://github.com/ameksike/ksmf/wiki/Modules)
