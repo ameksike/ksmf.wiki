@@ -1,4 +1,6 @@
 
+### Complete example of configuration with 3 environments
+``` [PROJECT_PATH]/cfg/core.json ```
 ```json
 {
     "development": {
@@ -26,21 +28,9 @@
             }
         },
         "event": {
-            "onInitConfig": [{
-                "name": "ksmf",
-                "type": "lib",
-                "namespace": "dao.Wrapper"
-            }],
-            "onInitModules": [{
-                "name": "ksmf",
-                "type": "lib",
-                "namespace": "dao.Wrapper"
-            }],
-            "onLoadModule": [{
-                "name": "ksmf",
-                "type": "lib",
-                "namespace": "dao.Wrapper"
-            }]
+            "onInitConfig": ["dao.wrapper"],
+            "onInitModules": ["dao.wrapper"],
+            "onLoadModule": ["dao.wrapper"]
         },
         "helper": {
             "sequelize": {
@@ -52,8 +42,20 @@
                 }
             },
             "dao": {
-                "type": "alias",
-                "source": "sequelize"
+                "name": "ksmf",
+                "type": "lib",
+                "namespace": "dao.Sequelize",
+                "dependency": {
+                    "helper": "helper"
+                }
+            },
+            "dao.wrapper": {
+                "name": "ksmf",
+                "type": "lib",
+                "namespace": "dao.Wrapper",
+                "dependency": {
+                    "helper": "helper"
+                }
             },
             "error": {
                 "name": "ksmf",
@@ -66,18 +68,16 @@
                 "namespace": "app.Logger"
             }
         },
-        "cron": [
-            {
-                "env": "SCHEDULE_RETRIVE_DATA",
-                "value": "0/1 * * * *",
-                "target": {
-                    "type": "action",
-                    "module": "etl",
-                    "name": "LoginService",
-                    "action": "dailyProcessing"
-                }
+        "cron": [{
+            "env": "SCHEDULE_RETRIVE_DATA",
+            "value": "0/1 * * * *",
+            "target": {
+                "type": "action",
+                "module": "etl",
+                "name": "LoginService",
+                "action": "dailyProcessing"
             }
-        ]
+        }]
     },
     "production": {
         "port": 3000,
@@ -103,6 +103,11 @@
                 "action": "home"
             }
         },
+        "event": {
+            "onInitConfig": ["dao.wrapper"],
+            "onInitModules": ["dao.wrapper"],
+            "onLoadModule": ["dao.wrapper"]
+        },
         "helper": {
             "sequelize": {
                 "name": "ksmf",
@@ -120,6 +125,14 @@
                     "helper": "helper"
                 }
             },
+            "dao.wrapper": {
+                "name": "ksmf",
+                "type": "lib",
+                "namespace": "dao.Wrapper",
+                "dependency": {
+                    "helper": "helper"
+                }
+            },
             "error": {
                 "name": "ksmf",
                 "type": "lib",
@@ -131,18 +144,16 @@
                 "namespace": "app.Logger"
             }
         },
-        "cron": [
-            {
-                "env": "SCHEDULE_RETRIVE_DATA",
-                "value": "0/1 * * * *",
-                "target": {
-                    "type": "action",
-                    "module": "etl",
-                    "name": "LoginService",
-                    "action": "dailyProcessing"
-                }
+        "cron": [{
+            "env": "SCHEDULE_RETRIVE_DATA",
+            "value": "0/1 * * * *",
+            "target": {
+                "type": "action",
+                "module": "etl",
+                "name": "LoginService",
+                "action": "dailyProcessing"
             }
-        ]
+        }]
     },
     "test": {
         "port": 3031,
