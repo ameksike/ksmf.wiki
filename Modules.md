@@ -13,3 +13,5 @@ module.exports = Mod1Module;
 
 ```
 
+for more information on controllers see the section: **[Controllers](https://github.com/ameksike/ksmf/wiki/Controllers)**
+
