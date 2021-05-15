@@ -1,3 +1,6 @@
+The framework configuration is divided into two main files
++ [PROJECT_PATH]/cfg/config.json
++ [PROJECT_PATH]/cfg/core.json
 
 ### Complete example of configuration with 3 environments
 
