@@ -1,3 +1,22 @@
+KsMf defines a series of events that are emitted at different points in the application, which are described below:
+
+### Sequential events list when starting the application
+1. onInitConfig
+2. onInitApp
+3. onInitModules
+4. onLoadModule
+5. onInitRoutes
+6. onLoadRoutes
+7. onStart
+
+### Other Events 
+* onStop
+* on404
+* onError
+
+These events are configured in the core.json in the events section.
+
+### Event subscription example
 
 ```json
 {
