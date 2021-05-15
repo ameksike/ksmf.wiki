@@ -1,6 +1,4 @@
 
-## Project Skeleton
-
 ```
 + bin/
 |    - server.js
