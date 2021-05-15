@@ -1,0 +1,25 @@
+### Redefine Web App options 
+Keep in mind that this framework is based on express in order to obtain its strengths and define a modular architecture. Therefore it is possible to modify the options of our application, redefining the method *Module::initApp*.
+
+```js
+const KsMf = require('ksmf');
+
+class Mod2Module extends KsMf.app.Module {
+
+    initApp() {
+
+        this.web.use((err, req, res, next) => {
+            this.setError(err, req, res, next);
+        });
+
+        this.web.use(express.json());
+
+        super.initApp(); 
+    }
+
+}
+module.exports = Mod2Module;
+
+```
+
+Note that the Module :: web property has the express app instance.
