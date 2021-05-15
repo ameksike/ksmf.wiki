@@ -1,5 +1,36 @@
 
 ### Complete example of configuration with 3 environments
+
+``` [PROJECT_PATH]/cfg/config.json ```
+```json 
+{
+    "development": {
+        "port": "5432",
+        "host": "127.0.0.1",
+        "database": "demodb",
+        "username": "postgres",
+        "password": "postgres",
+        "dialect": "postgres",
+        "protocol": "postgres"
+    },
+    "production": {
+        "use_env_variable": "DATABASE_URL",
+        "dialect": "postgres",
+        "dialectOptions": {
+            "ssl": {
+                "rejectUnauthorized": false
+             }
+        }
+    },
+    "test": {
+        "dialect": "sqlite",
+        "protocol": "sqlite",
+        "storage": ":memory:",
+        "logging": false
+    }
+}
+```
+
 ``` [PROJECT_PATH]/cfg/core.json ```
 ```json
 {
@@ -10,7 +41,7 @@
         "log": 1,
         "module": {
             "load": [
-                "etl",
+                "demo",
                 "app",
                 {
                     "name": "ksmf",
@@ -86,7 +117,7 @@
         "log": 1,
         "module": {
             "load": [
-                "etl",
+                "demo",
                 "app",
                 {
                     "name": "ksmf",
@@ -162,7 +193,7 @@
         "log": 0,
         "module": {
             "load": [
-                "etl",
+                "demo",
                 "app"
             ]
         },
