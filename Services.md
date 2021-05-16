@@ -10,8 +10,7 @@ class DefaultController extends KsMf.app.Controller {
             path: 'controller',
             module: 'person',
             options: {
-                opt: this.opt,
-                dao: this.dao
+                opt: this.opt
             },
             dependency: {
                 'helper': 'helper'
