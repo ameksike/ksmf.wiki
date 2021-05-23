@@ -6,24 +6,34 @@ const KsMf = require('ksmf');
 
 class DefaultController extends KsMf.app.Controller {
 
-    list(req, res) {
-        res.json({ data: 'DefaultController-list' });
+    constructor(opt) {
+        super(opt);
     }
 
-    select(req, res) {
-        res.end('DefaultController-select');
+    init() { }
+
+    list(req, res, next) {
+        res.json({ "message": `REST API <${this.opt.name}> LIST.` });
     }
 
-    insert(req, res) {
-        res.end('DefaultController-insert');
+    select(req, res, next) {
+        res.json({ "message": `REST API <${this.opt.name}> SELECT, ID:${req.params.id}.` });
     }
 
-    update(req, res) {
-        res.end('DefaultController-update');
+    delete(req, res, next) {
+        res.json({ "message": `REST API <${this.opt.name}> DELETE, ID:${req.params.id}.` });
     }
 
-    delete(req, res) {
-        res.end('DefaultController-delete');
+    clean(req, res, next) {
+        res.json({ "message": `REST API <${this.opt.name}> CLEAN.` });
+    }
+
+    update(req, res, next) {
+        res.json({ "message": `REST API <${this.opt.name}> UPDATE, ID:${req.params.id}.` });
+    }
+
+    insert(req, res, next) {
+        res.json({ "message": `REST API <${this.opt.name}> INSERT.` });
     }
 }
 
@@ -62,6 +72,7 @@ By default, the controllers implement the routes associated with a REST API or R
  PUT      /prefix/resource/:id    Controller::update
  PATCH    /prefix/resource/:id    Controller::update
  DELETE   /prefix/resource/:id    Controller::delete
+ DELETE   /prefix/resource        Controller::clean
  -----------------------------------------------------
 ```
 
@@ -118,6 +129,7 @@ Taking it into account, for example, for a module named *Person* and a controlle
  PUT      /person/address/:id    AddressController::update
  PATCH    /person/address/:id    AddressController::update
  DELETE   /person/address/:id    AddressController::delete
+ DELETE   /person/address        AddressController::clean
  -----------------------------------------------------------
 ```
 
