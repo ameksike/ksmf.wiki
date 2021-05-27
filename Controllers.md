@@ -133,7 +133,7 @@ module.exports = [
     {
         route: '/forest/actions/person/confirmed',
         controller: 'PersonController',
-        action: 'setConfirmedFraud',
+        action: 'setConfirmed',
         method: 'post'
     }
 ]
