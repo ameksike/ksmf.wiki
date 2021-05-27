@@ -128,7 +128,7 @@ The routing table in the previous example looks like this:
  -----------------------------------------------------------
 ```
 
-When specifying the **REST** type method, the INSERT, UPDATE, DELETE, CLEAN, SELECT and LIST routes are automatically defined on the specified controller. It is also possible to disable REST type options by setting the global property called rest to false. 
+When specifying the **REST** type method, the *INSERT, UPDATE, DELETE, CLEAN, SELECT and LIST* routes are automatically defined on the specified controller. It is also possible to disable REST type options by setting the global property called rest to false. 
 
 ```js
 class ForestModule extends KsMf.app.Module {
