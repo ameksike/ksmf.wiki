@@ -108,6 +108,36 @@ class AppModule extends KsMf.app.Module {
 }
 module.exports = AppModule;
 ```
+When specifying the **REST** type method, the INSERT, UPDATE, DELETE, CLEAN, SELECT and LIST routes are automatically defined on the specified controller. It is also possible to disable REST type options by setting the global property called rest to false. 
+
+```js
+class ForestModule extends KsMf.app.Module {
+
+    init() {
+        this.rest = false;
+        this.routes = require('./config/routes');
+        super.init();
+    }
+}
+```
+In the previous example, the rest options are disabled and routes definition is delegated to an external file, for get a clean code, with content similar to that shown below:
+
+```js
+module.exports = [
+    {
+        route: "/forest/actions/person/extradata",
+        controller: 'PersonController',
+        action: 'getExtraData',
+        method: 'post'
+    },
+    {
+        route: '/forest/actions/person/confirmed',
+        controller: 'PersonController',
+        action: 'setConfirmedFraud',
+        method: 'post'
+    }
+]
+```
 
 ### Adding custom routes to a controllerby redefinition
 ```js
