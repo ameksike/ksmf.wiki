@@ -89,12 +89,13 @@ class AppModule extends KsMf.app.Module {
             {
                 route: this.prefix + "/auth/login",
                 controller: 'DefaultController',
-                action: 'session',
+                action: 'login',
                 method: 'post'
             }, 
             {
                 route: this.prefix + "/auth/logout",
                 controller: 'DefaultController',
+                action: 'logout',
                 method: 'get'
             },
             {
@@ -108,6 +109,25 @@ class AppModule extends KsMf.app.Module {
 }
 module.exports = AppModule;
 ```
+
+The routing table in the previous example looks like this:
+```
+-----------------------------------------------------------
+ METHOD | URL PATH             | CONTROLLER ACTION
+-----------------------------------------------------------
+ POST	  /app/auth/login	 DefaultController::login
+ GET	  /app/auth/logout	 DefaultController::logout
+ 
+ GET      /app/person        	 CrudController::list
+ GET      /app/person/:id    	 CrudController::select
+ POST     /app/person        	 CrudController::insert
+ PUT      /app/person/:id    	 CrudController::update
+ PATCH    /app/person/:id    	 CrudController::update
+ DELETE   /app/person/:id    	 CrudController::delete
+ DELETE   /app/person        	 CrudController::clean
+ -----------------------------------------------------------
+```
+
 When specifying the **REST** type method, the INSERT, UPDATE, DELETE, CLEAN, SELECT and LIST routes are automatically defined on the specified controller. It is also possible to disable REST type options by setting the global property called rest to false. 
 
 ```js
