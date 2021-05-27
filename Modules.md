@@ -13,5 +13,19 @@ module.exports = Mod1Module;
 
 ```
 
+an example of the structure for the person module could be: 
+```
++ person/
+|    + config/
+|    |    - routes.js
+|    + controller/
+|    |    - DefaultController.js
+|    |    - DefaultController.spec.js
+|    + service/
+|    |    - DefaultService.js
+|    + model/
+|    |    - Person.js
+|    - index.js
+```
 for more information on controllers see the section: **[Controllers](https://github.com/ameksike/ksmf/wiki/Controllers)**
 
