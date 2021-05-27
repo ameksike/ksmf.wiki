@@ -78,8 +78,38 @@ By default, the controllers implement the routes associated with a REST API or R
 
 It is also possible to define new routes by modifying the *Module::initRoutesREST* or *Module::initRoutesWeb* being *initRoutesWeb* the recommended one in case you do not want to modify the rest of the RESTFull type routes and avoiding issues by not explicitly calling *super.initRoutesREST(opt)*
 
+### Adding custom routes and REST controller
+```js
+const KsMf = require('ksmf');
+class AppModule extends KsMf.app.Module {
 
-### Adding custom routes to a controller
+    initConfig() {
+ 
+        this.routes = [
+            {
+                route: this.prefix + "/auth/login",
+                controller: 'DefaultController',
+                action: 'session',
+                method: 'post'
+            }, 
+            {
+                route: this.prefix + "/auth/logout",
+                controller: 'DefaultController',
+                method: 'get'
+            },
+            {
+                route: this.prefix + "/person",
+                controller: 'CrudController',
+                method: 'rest'
+            }
+        ];
+
+    }
+}
+module.exports = AppModule;
+```
+
+### Adding custom routes to a controllerby redefinition
 ```js
 const KsMf = require('ksmf');
 
@@ -116,6 +146,8 @@ class PersonModule extends KsMf.app.Module {
 module.exports = PersonModule;
 
 ```
+
+
 
 Taking it into account, for example, for a module named *Person* and a controller named *Address*, the routing pattern would be the following:
 
