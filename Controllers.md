@@ -166,6 +166,16 @@ module.exports = [
     }
 ]
 ```
+```
++ forest/
+|    + config/
+|    |    - routes.js
+|    + controller/
+|    |    - PersonController.js
+|    + model/
+|    |    - Person.js
+|    - index.js
+```
 
 ### Adding custom routes to a controllerby redefinition
 ```js
