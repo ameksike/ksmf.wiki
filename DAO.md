@@ -105,3 +105,5 @@ const result = await model.destroy({
 	}
 });
 ```
+
+For more information on the use of Sequelize see the following [link](https://sequelize.org/master/manual/model-basics.html).
