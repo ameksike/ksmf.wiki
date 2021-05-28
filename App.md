@@ -22,7 +22,7 @@ module.exports = Mod2Module;
 
 ```
 
-Note that the Module :: web property has the express app instance.
+Note that the **Module::web** property has the **Express Js** app instance.
 ## Related topics 
 + [Web Server](https://github.com/ameksike/ksmf/wiki/Web-Server)
 + [Modules](https://github.com/ameksike/ksmf/wiki/Modules)
