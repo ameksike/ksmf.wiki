@@ -27,5 +27,5 @@ an example of the structure for the person module could be:
 |    |    - Person.js
 |    - index.js
 ```
-for more information on controllers see the section: **[Controllers](https://github.com/ameksike/ksmf/wiki/Controllers)**
+for more information on controllers see the section: **[Controllers](https://github.com/ameksike/ksmf/wiki/Controllers)**, also you can see [Data Base](https://github.com/ameksike/ksmf/wiki/DAO) section.
 
