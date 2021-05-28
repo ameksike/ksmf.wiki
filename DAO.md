@@ -24,6 +24,79 @@ $ npm install --save sqlite3
 $ npm install --save tedious # Microsoft SQL Server
 ```
 
+Example of configuring the DAO lib using Sequelize as a base
+```
+{
+    "development": {
+        "port": 3030,
+        "host": "localhost",
+        "protocol": "http",
+        "log": 2,
+        "module": {
+            "load": [
+                "etl",
+                "forest",
+                "app",
+                {
+                    "name": "ksmf",
+                    "type": "lib",
+                    "namespace": "task.Cron"
+                }
+            ]
+        },
+        "route": {
+            "/": {
+                "method": "get",
+                "module": "app",
+                "controller": "DefaultController",
+                "action": "home"
+            }
+        },
+        "event": {
+            "onInitConfig": ["dao.wrapper"],
+            "onInitModules": ["dao.wrapper"],
+            "onLoadModule": ["dao.wrapper"]
+        },
+        "helper": {
+            "dao": {
+                "name": "ksmf",
+                "type": "lib",
+                "namespace": "dao.Sequelize",
+                "dependency": {
+                    "helper": "helper"
+                }
+            },
+            "dao.wrapper": {
+                "name": "ksmf",
+                "type": "lib",
+                "params": { "exclude": ["forest"] },
+                "namespace": "dao.Wrapper",
+                "dependency": {
+                    "helper": "helper"
+                }
+            },
+        }
+    }
+}
+``` 
+
+Example of a typical module with several models 
+```
++ app/
+|    + config/
+|    |    - routes.js
+|    + controller/
+|    |    - DefaultController.js
+|    + service/
+|    |    - DefaultService.js
+|    + model/
+|    |    - Person.js
+|    |    - Address.js
+|    |    - Country.js
+|    - index.js
+```
+
+Through the helper resource you can access the lib with DAO aliases
 ```js
 const dao = this.helper('dao');
 const model = dao.models['Person'];
