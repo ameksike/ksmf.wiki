@@ -90,3 +90,18 @@ const data = await model.create({
    'sex': 'M'
 });
 ```
+
+Example of deleting a record by id 
+```js
+const dao = this.helper('dao');
+const model = dao.models['Country'];
+const Sequelize = dao.manager;
+
+const result = await model.destroy({
+	where: {
+		"id": {
+			[Sequelize.Op.eq]: id
+		}
+	}
+});
+```
