@@ -10,7 +10,7 @@
 - .gitignore
 - README.md
 ```
-### Example of a basic implementation of a web server
+### Example of a basic implementation of a Web Server [bin/server.js]
 ```js
 try {
     const KsMf = require('ksmf');
