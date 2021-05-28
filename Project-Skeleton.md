@@ -39,7 +39,7 @@
 ```
 
 ### Description by directories
-* **bin:** it contain the web server executable.
-* **cfg:** it contain the configurations files, config.json for app configurations and core.json for framework.
-* **src:** would be the source code that is grouped by modules, where the app should be the main module although this is not mandatory. Each module has a main file that responds to the actions of the module, this is composed as required by controllers, services, models, etc.
-* **db:** it contain the models and migrations, it is not mandatory.
+* **bin:** it contain the web server executable, see section: [Web Server](https://github.com/ameksike/ksmf/wiki/Web-Server).
+* **cfg:** it contain the configurations files, config.json for app configurations and core.json for framework, see section: [Setting](https://github.com/ameksike/ksmf/wiki/Setting).
+* **src:** would be the source code that is grouped by modules, where the app should be the main module although this is not mandatory. Each module has a main file that responds to the actions of the module, this is composed as required by controllers, services, models, etc, see section: [Modules](https://github.com/ameksike/ksmf/wiki/Modules).
+* **db:** it contain the models and migrations, it is not mandatory, see section: [DAO](https://github.com/ameksike/ksmf/wiki/DAO).
