@@ -242,3 +242,9 @@ and for custom routes like the one in the previous example it would be:
  GET      /person/fill           AddressController::fill
 -----------------------------------------------------------
 ```
+
+### Related topics 
++ [Data Base](https://github.com/ameksike/ksmf/wiki/DAO)
++ [Modules](https://github.com/ameksike/ksmf/wiki/Modules)
++ [App](https://github.com/ameksike/ksmf/wiki/App)
++ [Settings](https://github.com/ameksike/ksmf/wiki/Setting)
