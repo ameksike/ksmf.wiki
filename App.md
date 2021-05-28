@@ -27,3 +27,4 @@ Note that the *Module::web* property has the **[Express Js](https://expressjs.co
 + [Web Server](https://github.com/ameksike/ksmf/wiki/Web-Server)
 + [Modules](https://github.com/ameksike/ksmf/wiki/Modules)
 + [Settings](https://github.com/ameksike/ksmf/wiki/Setting)
++ [Events](https://github.com/ameksike/ksmf/wiki/Events)
