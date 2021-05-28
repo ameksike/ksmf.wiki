@@ -8,8 +8,8 @@ The design of a module can be as complex or simple as it is needed, all its part
 
 ```js
 const KsMf = require('ksmf');
-class Mod1Module extends KsMf.app.Module { }
-module.exports = Mod1Module;
+class PersonModule extends KsMf.app.Module { }
+module.exports = PersonModule;
 
 ```
 
