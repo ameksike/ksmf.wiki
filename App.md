@@ -8,8 +8,8 @@ class PersonModule extends KsMf.app.Module {
 
     initApp() {
 
-        this.web.use((err, req, res, next) => {
-            this.setError(err, req, res, next);
+        this.web.use((error, req, res, next) => {
+            console.log(error);
         });
 
         super.initApp(); 
