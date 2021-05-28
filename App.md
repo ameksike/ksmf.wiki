@@ -12,8 +12,6 @@ class PersonModule extends KsMf.app.Module {
             this.setError(err, req, res, next);
         });
 
-        this.web.use(express.json());
-
         super.initApp(); 
     }
 
