@@ -4,7 +4,7 @@ Keep in mind that this framework is based on express in order to obtain its stre
 ```js
 const KsMf = require('ksmf');
 
-class Mod2Module extends KsMf.app.Module {
+class PersonModule extends KsMf.app.Module {
 
     initApp() {
 
@@ -18,7 +18,7 @@ class Mod2Module extends KsMf.app.Module {
     }
 
 }
-module.exports = Mod2Module;
+module.exports = PersonModule;
 
 ```
 
