@@ -106,7 +106,7 @@ const result = await model.destroy({
 });
 ```
 
-### DAO Instance
+### DAO Sequelize Instance
 + **dao.models** contains a list with all the loaded models associated with a nominal identifier. 
 + **dao.manager** contains the *require('sequelize')*
 + **dao.driver** contains an instance of Sequelize.
