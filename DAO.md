@@ -33,24 +33,7 @@ Example of configuring the DAO lib using Sequelize as a base
         "protocol": "http",
         "log": 2,
         "module": {
-            "load": [
-                "etl",
-                "forest",
-                "app",
-                {
-                    "name": "ksmf",
-                    "type": "lib",
-                    "namespace": "task.Cron"
-                }
-            ]
-        },
-        "route": {
-            "/": {
-                "method": "get",
-                "module": "app",
-                "controller": "DefaultController",
-                "action": "home"
-            }
+            "load": [ "app" ]
         },
         "event": {
             "onInitConfig": ["dao.wrapper"],
