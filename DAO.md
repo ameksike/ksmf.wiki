@@ -23,3 +23,14 @@ $ npm install --save mariadb
 $ npm install --save sqlite3
 $ npm install --save tedious # Microsoft SQL Server
 ```
+
+```js
+const dao = this.helper('dao');
+const model = dao.models['Person'];
+
+const data = await model.create({
+   'name': 'Smith',
+   'age': 35,
+   'sex': 'M'
+});
+```
