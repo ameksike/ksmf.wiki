@@ -6,3 +6,18 @@ Currently there is support for:
 
 ## Sequelize
 [Sequelize](https://sequelize.org/master/index.html) is a promise-based Node.js ORM for Postgres, MySQL, MariaDB, SQLite and Microsoft SQL Server. It features solid transaction support, relations, eager and lazy loading, read replication and more.
+
+The DAO section of the KsMf framework is an additional resource so the dependencies are not included and must be installed manually. 
+
+```
+npm install --save sequelize
+```
+
+You'll also have to manually install the driver for your database of choice:
+
+# One of the following:
+$ npm install --save pg pg-hstore # Postgres
+$ npm install --save mysql2
+$ npm install --save mariadb
+$ npm install --save sqlite3
+$ npm install --save tedious # Microsoft SQL Server
