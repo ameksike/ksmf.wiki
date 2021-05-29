@@ -40,7 +40,7 @@ Core config example **[PROJECT_PATH]/cfg/core.json**
 ```
 {
     "development": {
-        "port": 3031,
+        "port": 3030,
         "host": "localhost",
         "protocol": "http",
         "log": 1,
