@@ -1,0 +1,66 @@
+
+### Example of simple project
+```
+{
+  "name": "api.heroku",
+  "version": "1.0.0",
+  "description": "api.heroku",
+  "main": "bin/server.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node ./bin/server.js",
+    "db:migrate": "npx sequelize-cli db:migrate",
+    "db:migrate:undo": "npx sequelize-cli db:migrate:undo",
+    "db:migrate:status": "npx sequelize-cli db:migrate:status",
+    "db:migrate:generate": "npx sequelize-cli migration:generate --name",
+    "db:migration:generate": "npx sequelize-cli migration:generate --name",
+    "heroku-postbuild": "node_modules/.bin/sequelize db:migrate"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ameksike/api.heroku.git"
+  },
+  "keywords": [
+    "api.heroku"
+  ],
+  "author": "TropiPay",
+  "license": "TropiPay",
+  "bugs": {
+    "url": "https://github.com/ameksike/api.heroku/issues"
+  },
+  "homepage": "https://github.com/ameksike/api.heroku#readme",
+  "dependencies": {
+    "base-64": "^1.0.0",
+    "body-parser": "^1.19.0",
+    "compression": "^1.7.3",
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "formidable": "^1.2.2",
+    "ioredis": "^4.17.3",
+    "js-sha256": "^0.9.0",
+    "js-sha512": "^0.8.0",
+    "jsonapi-serializer": "^3.6.4",
+    "jsonwebtoken": "^8.3.0",
+    "ksmf": "^1.0.32",
+    "md5": "^2.2.1",
+    "node-cron": "^3.0.0",
+    "otplib": "^12.0.1",
+    "pg": "^8.5.1",
+    "pg-hstore": "^2.3.3",
+    "sequelize": "^6.6.2",
+    "sequelize-auto-migrations": "^1.0.2",
+    "sequelize-cli": "^5.5.0",
+    "sha1": "^1.1.1"
+  },
+  "devDependencies": {
+    "jest": "^26.6.3",
+    "sqlite3": "^5.0.2",
+    "supertest": "^6.1.3"
+  },
+  "engines": {
+    "node": "12.x",
+    "npm": "6.x"
+  }
+}
+```
