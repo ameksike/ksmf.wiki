@@ -45,17 +45,7 @@ Core config example **[PROJECT_PATH]/cfg/core.json**
         "protocol": "http",
         "log": 1,
         "module": {
-            "load": [
-                "app"
-            ]
-        },
-        "route": {
-            "/": {
-                "method": "get",
-                "module": "app",
-                "controller": "DefaultController",
-                "action": "home"
-            }
+            "load": [ ]
         },
         "event": { },
         "helper": { 
