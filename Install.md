@@ -74,6 +74,8 @@ Core config example **[PROJECT_PATH]/cfg/core.json**
 }
 ```
 
+For more information about the configuration options of the framework see the following [link](https://github.com/ameksike/ksmf/wiki/Setting).
+
 Package config example **[PROJECT_PATH]/package.json**
 ```
 {
