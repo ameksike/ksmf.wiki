@@ -2,7 +2,7 @@
 
 ### Get started
 1. [Install](https://github.com/ameksike/ksmf/wiki/Install)
-2. [Hello World](#)
+2. [Hello World](https://github.com/ameksike/ksmf/wiki/Hello-World)
 
 ### Other topics
 3. [Project Skeleton](https://github.com/ameksike/ksmf/wiki/Project-Skeleton)
