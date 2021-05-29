@@ -28,7 +28,7 @@ Make sure your **app** module is in the list of modules to load.
 ```
 {
     "development": {
-        "port": 3031,
+        "port": 3030,
         "host": "localhost",
         "protocol": "http",
         "log": 1,
@@ -51,3 +51,8 @@ Make sure your **app** module is in the list of modules to load.
     }
 }
 ```
+
+Finally access from your web browser to the address:
+```
+http://localhost:3030/
+``` 
