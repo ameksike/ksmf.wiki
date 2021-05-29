@@ -36,7 +36,7 @@ it is recommended to create a file named core.json in the cfg directory.
 |    - package.json
 ```
 
-Core config example **[PROJECT_PATH]/cfg/core.json**
+Modify the scripts option in the package.json file to include the option to run the server. Core config example **[PROJECT_PATH]/cfg/core.json**
 ```
 {
     "development": {
