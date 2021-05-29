@@ -92,3 +92,8 @@ Package config example **[PROJECT_PATH]/package.json**
   }
 }
 ```
+
+### Run project
+```
+npm start
+```
