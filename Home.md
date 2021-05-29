@@ -4,6 +4,7 @@
 * [Modules](https://github.com/ameksike/ksmf/wiki/Modules)
 * [Controllers](https://github.com/ameksike/ksmf/wiki/Controllers)
 * [Services](https://github.com/ameksike/ksmf/wiki/Services)
+* [Test](https://github.com/ameksike/ksmf/wiki/Test)
 * [App](https://github.com/ameksike/ksmf/wiki/App)
 
 This is a project example that is based on this framework: [API.Heroku](https://github.com/ameksike/api.heroku) 
