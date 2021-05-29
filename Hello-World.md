@@ -12,6 +12,42 @@ It is recommended to create a first module in the **src** directory, it is usual
 Each module must have a main file named index.js by naming convention. 
 ```js
 const KsMf = require('ksmf');
-class AppModule extends KsMf.app.Module {}
+class AppModule extends KsMf.app.Module {
+    init(){
+        this.app.get('/', (req, res, next) => {
+           res.end('Hello-World');
+        });
+    }
+}
 module.exports = AppModule;
+```
+
+Make sure your **app** module is in the list of modules to load.
+
+**[PROJECT_PATH]/cfg/core.json**
+```
+{
+    "development": {
+        "port": 3031,
+        "host": "localhost",
+        "protocol": "http",
+        "log": 1,
+        "module": {
+            "load": [ "app" ]
+        },
+        "event": { },
+        "helper": { 
+            "error": {
+                "name": "ksmf",
+                "type": "lib",
+                "namespace": "app.Error"
+            },
+            "logger": {
+                "name": "ksmf",
+                "type": "lib",
+                "namespace": "app.Logger"
+            }
+        }
+    }
+}
 ```
