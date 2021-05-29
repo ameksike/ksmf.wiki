@@ -1,5 +1,7 @@
 **KsMf** is a modular microframework for create minimalistic web application or REST API based on [Express Js](https://expressjs.com/es/) and [KsDp](https://github.com/ameksike/ksdp/wiki).
 
+[![Rate on Openbase](https://badges.openbase.com/js/rating/ksmf.svg)](https://openbase.com/js/ksmf?utm_source=embedded&utm_medium=badge&utm_campaign=rate-badge)
+
 ### Get started
 1. [Install](https://github.com/ameksike/ksmf/wiki/Install)
 2. [Hello World](https://github.com/ameksike/ksmf/wiki/Hello-World)
