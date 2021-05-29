@@ -246,5 +246,6 @@ and for custom routes like the one in the previous example it would be:
 ### Related topics 
 + [Data Base](https://github.com/ameksike/ksmf/wiki/DAO)
 + [Modules](https://github.com/ameksike/ksmf/wiki/Modules)
++ [Test](https://github.com/ameksike/ksmf/wiki/Test)
 + [App](https://github.com/ameksike/ksmf/wiki/App)
 + [Settings](https://github.com/ameksike/ksmf/wiki/Setting)
