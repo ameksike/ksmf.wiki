@@ -21,7 +21,7 @@ Effective layout of a test case ensures all required actions are completed, impr
 3. Validation: Ensure the results of the test are correct. These results may include explicit outputs captured during execution or state changes in the UUT.
 4. Cleanup: Restore the UUT or the overall test system to the pre-test state. This restoration permits another test to execute immediately after this one. In some cases in order to preserve the information for possible test failure analysis the cleanup should be starting the test just before the test's setup run.
 
-### Test Structure 
+### Test on Module
 In general the tests are organized in two directories **controller** and **services**, controller for *integration tests* and services for *unit tests*.
 
 ```
@@ -40,6 +40,24 @@ In general the tests are organized in two directories **controller** and **servi
 ```
 **Note:** tests are identified by the prefix '.spec' 
 
+### Unit Test example
+```js
+const KsMf = require('ksmf');
+const app = new KsMf.app.WEB(__dirname + "/../../../").init();
 
+describe('APP controller', () => {
+    beforeAll(async () => { });
 
+    afterAll(async () => { });
+
+    it("should a valid call for app service", (done) => {
+        const srv = app.helper.get({
+            name: 'Authenticator',
+            dependency: { 'helper': 'helper' }
+        });
+        expect(srv).toBeInstanceOf(Object);
+        done();
+    });
+}
+```
 
