@@ -14,7 +14,7 @@
 ### Advanced topics
 1. [Test](https://github.com/ameksike/ksmf/wiki/Test)
 2. [Web App](https://github.com/ameksike/ksmf/wiki/App) 
-3. [CLI App](#) 
+3. [CLI App](https://github.com/ameksike/ksmf/wiki/App-CLI) 
 4. [Settings](https://github.com/ameksike/ksmf/wiki/Setting)
 5. [Routes](https://github.com/ameksike/ksmf/wiki/Routes)
 6. [Events](https://github.com/ameksike/ksmf/wiki/Events)
