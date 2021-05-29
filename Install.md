@@ -36,7 +36,7 @@ it is recommended to create a file named core.json in the cfg directory.
 |    - package.json
 ```
 
-Modify the scripts option in the package.json file to include the option to run the server. Core config example **[PROJECT_PATH]/cfg/core.json**
+Core config example **[PROJECT_PATH]/cfg/core.json**
 ```
 {
     "development": {
@@ -76,6 +76,7 @@ Modify the scripts option in the package.json file to include the option to run 
 
 For more information about the configuration options of the framework see the following [link](https://github.com/ameksike/ksmf/wiki/Setting).
 
+Modify the scripts option in the package.json file to include the option to run the server. 
 Package config example **[PROJECT_PATH]/package.json**
 ```
 {
