@@ -1,5 +1,7 @@
 
 ### Create project
+Note that KsMf is public in the [npm](https://www.npmjs.com/package/ksmf) repository which facilitates its installation and distribution.
+
 ```
 cd [PROJECT_PATH]
 npm init 
