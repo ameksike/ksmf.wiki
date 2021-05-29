@@ -1,4 +1,31 @@
 
+### Create project
+```
+cd [PROJECT_PATH]
+npm init 
+npm install ksmf
+```
+
+### Create Web Server 
+it is recommended to create a file named server.js in the bin directory.
+```
++ [PROJECT_PATH]/
+|    + bin/
+|    |    - server.js
+|    + cfg/
+|    + src/
+|    - package.json
+```
+
+Server code example **[PROJECT_PATH]/bin/server.js**
+```js
+    const KsMf = require('ksmf');
+    const app = new KsMf.app.WEB(__dirname + "/../");
+    module.exports = app.init().run();
+```
+
+for more information about the web server see the following [link](https://github.com/ameksike/ksmf/wiki/Web-Server).
+
 ### Example of simple project
 ```
 {
