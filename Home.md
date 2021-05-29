@@ -4,12 +4,15 @@
 1. [Install](https://github.com/ameksike/ksmf/wiki/Install)
 2. [Hello World](https://github.com/ameksike/ksmf/wiki/Hello-World)
 
-### Other topics
+### Develop topics
 3. [Project Skeleton](https://github.com/ameksike/ksmf/wiki/Project-Skeleton)
 4. [Modules](https://github.com/ameksike/ksmf/wiki/Modules)
 5. [Controllers](https://github.com/ameksike/ksmf/wiki/Controllers)
 6. [Services](https://github.com/ameksike/ksmf/wiki/Services)
-7. [Test](https://github.com/ameksike/ksmf/wiki/Test)
-8. [Web App](https://github.com/ameksike/ksmf/wiki/App) 
+7. [Data Base](https://github.com/ameksike/ksmf/wiki/DAO)
+
+### Advanced topic
+8. [Test](https://github.com/ameksike/ksmf/wiki/Test)
+9. [Web App](https://github.com/ameksike/ksmf/wiki/App) 
 
 This is a project example that is based on this framework: [API.Heroku](https://github.com/ameksike/api.heroku) 
