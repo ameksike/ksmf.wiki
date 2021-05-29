@@ -76,7 +76,7 @@ Core config example **[PROJECT_PATH]/cfg/core.json**
 
 For more information about the configuration options of the framework see the following [link](https://github.com/ameksike/ksmf/wiki/Setting).
 
-Modify the scripts option in the package.json file to include the option to run the server. 
+Modify the **scripts** option in the **package.json** file to include the option to run the server. 
 Package config example **[PROJECT_PATH]/package.json**
 ```
 {
