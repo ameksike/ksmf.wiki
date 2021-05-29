@@ -1,8 +1,11 @@
 **KsMf** is a modular microframework for create minimalistic web application or REST API based on [Express Js](https://expressjs.com/es/) and [KsDp](https://github.com/ameksike/ksdp/wiki).
 
-1. [Project Skeleton](https://github.com/ameksike/ksmf/wiki/Project-Skeleton)
-2. [Install](https://github.com/ameksike/ksmf/wiki/Install)
-3. [Hello Word](#)
+### Get started
+1. [Install](https://github.com/ameksike/ksmf/wiki/Install)
+2. [Hello World](#)
+
+### Other topics
+3. [Project Skeleton](https://github.com/ameksike/ksmf/wiki/Project-Skeleton)
 4. [Modules](https://github.com/ameksike/ksmf/wiki/Modules)
 5. [Controllers](https://github.com/ameksike/ksmf/wiki/Controllers)
 6. [Services](https://github.com/ameksike/ksmf/wiki/Services)
