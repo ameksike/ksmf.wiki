@@ -11,7 +11,7 @@ Writing the tests first: The tests should be written before the functionality th
 
 Each test case fails initially: This ensures that the test really works and can catch an error. Once this is shown, the underlying functionality can be implemented. This has led to the "test-driven development mantra", which is "red/green/refactor", where red means fail and green means pass. Test-driven development constantly repeats the steps of adding test cases that fail, passing them, and refactoring. Receiving the expected test results at each stage reinforces the developer's mental model of the code, boosts confidence and increases productivity. 
 
-### Test structure
+### Test Structure
 
 Effective layout of a test case ensures all required actions are completed, improves the readability of the test case, and smooths the flow of execution. Consistent structure helps in building a self-documenting test case. A commonly applied structure for test cases has (1) setup, (2) execution, (3) validation, and (4) cleanup.
 
@@ -61,3 +61,61 @@ describe('APP controller', () => {
 }
 ```
 
+### Integrations Test example
+```js
+const KsMf = require('ksmf');
+const app = new KsMf.app.WEB(__dirname + "/../../../").init();
+const web = app.web;
+const dao = app.helper.get('dao');
+
+const supertest = require('supertest');
+const req = supertest(web);
+
+const baseUrl = '/person';
+const models = {};
+const header = { 'Authorization': 'Bearer ' };
+
+describe('Etl DepositAccount CRUD', () => {
+
+    beforeAll(async () => {
+        try {
+            const auth = app.helper.get('auth');
+            header.Authorization = 'Bearer ' + auth.generateApikey();
+
+            jest.useFakeTimers();
+            await dao.driver.sync({ force: true });
+            const model = dao.models['Person'];
+
+            models.obj1 = await model.create({
+                "name": "Smith",
+                "age": 55,
+                "sex": "M",
+            });
+
+        } catch (error) {
+            console.log(error.toString());
+        }
+    });
+
+    afterAll(async () => {
+        for (let i in models) {
+            models[i].destroy();
+        }
+        web.stop();
+    });
+
+    it("should a valid request list", (done) => {
+        req
+            .get(baseUrl)
+            .set(header)
+            .send({
+                "version": '2.1',
+            })
+            .end((error, res) => {
+                expect(res.statusCode).toBe(200);
+                expect(res.body).toBeInstanceOf(Array);
+                done();
+            });
+    });
+});
+```
