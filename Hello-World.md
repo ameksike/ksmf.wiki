@@ -56,3 +56,5 @@ Finally access from your web browser to the address:
 ```
 http://localhost:3030/
 ``` 
+
+This is a simple example, although it is recommended that client requests be managed in different controllers. For more information abount Modules see the following [link](https://github.com/ameksike/ksmf/wiki/Modules).
