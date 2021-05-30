@@ -2,3 +2,24 @@ A dashboard is a tool used for information management and business intelligence.
 
 A data dashboard is an information management tool that visually tracks, analyzes and displays key performance indicators (KPI), metrics and key data points to monitor the health of a business, department or specific process. They are customizable to meet the specific needs of a department and company. Behind the scenes, a dashboard connects to your files, attachments, services and API’s, but on the surface displays all this data in the form of tables, line charts, bar charts and gauges. A data dashboard is the most efficient way to track multiple data sources because it provides a central location for businesses to monitor and analyze performance. Real-time monitoring reduces the hours of analyzing and long line of communication that previously challenged businesses.
 
+```
++ [PROJECT_PATH]/
+|    + bin/
+|    + cfg/
+|    + src/
+|    |    +    app/
+|    |    +    forest/
+|    - package.json
+```
+
+
+```
++ forest/
+|    + config/
+|    |    - routes.js
+|    + controller/
+|    |    - DefaultController.js
+|    + model/
+|    |    - Person.js
+|    - index.js
+```
