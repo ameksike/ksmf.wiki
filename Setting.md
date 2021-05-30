@@ -48,12 +48,7 @@ The framework configuration is divided into two main files
         "module": {
             "load": [
                 "demo",
-                "app",
-                {
-                    "name": "ksmf",
-                    "type": "lib",
-                    "namespace": "task.Cron"
-                }
+                "app"
             ]
         },
         "route": {
@@ -124,12 +119,7 @@ The framework configuration is divided into two main files
         "module": {
             "load": [
                 "demo",
-                "app",
-                {
-                    "name": "ksmf",
-                    "type": "lib",
-                    "namespace": "task.Cron"
-                }
+                "app"
             ]
         },
         "route": {
