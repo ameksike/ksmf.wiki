@@ -112,3 +112,34 @@ const result = await model.destroy({
 + **dao.driver** contains an instance of Sequelize.
 
 For more information on the use of Sequelize see the following [link](https://sequelize.org/master/manual/model-basics.html).
+
+Another important aspect is that in the case of data access, application-level configurations are required, these configurations are stored in a separate file located in _[PROJECT_PATH]/cfg/config.json_, Below is an example for the use of the Postgre SQL database:
+
+```json
+{
+    "development": {
+        "port": "5432",
+        "host": "127.0.0.1",
+        "database": "datawarehouse",
+        "username": "postgres",
+        "password": "postgres",
+        "dialect": "postgres",
+        "protocol": "postgres"
+    },
+    "production": {
+        "use_env_variable": "DATABASE_URL",
+        "dialect": "postgres",
+        "dialectOptions": {
+            "ssl": {
+                "rejectUnauthorized": false
+             }
+        }
+    },
+    "test": {
+        "dialect": "sqlite",
+        "protocol": "sqlite",
+        "storage": ":memory:",
+        "logging": false
+    }
+}
+```
