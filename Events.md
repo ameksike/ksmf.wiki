@@ -16,7 +16,7 @@ KsMf defines a series of events that are emitted at different points in the appl
 
 These events are configured in the core.json in the events section.
 
-### Event subscription example
+Event subscription example
 
 ```json
 {
@@ -61,4 +61,49 @@ These events are configured in the core.json in the events section.
         }
     }
 }
+```
+
+### Event onInitConfig
+Event that is executed when initializing the application, once the main configuration elements are loaded 
+
+```
+[PROJECT_PATH]/cfg/core.json
+```
+```js
+{
+    "development": {
+        "port": 3030,
+        "host": "localhost",
+        "protocol": "http",
+        "log": 3,
+        "module": {
+            "load": [
+                "app"
+            ]
+        },
+        "event": {
+            "onInitConfig": [
+                {
+                    "name": "DefaultService",
+                    "module": "app"
+                }
+            ]
+        },
+        "helper": {}
+    }
+}
+```
+
+```
+[PROJECT_PATH]/src/app/service/DefaultService.js
+```
+
+```js
+class DefaultService {
+
+    onInitConfig(config){
+        console.log(config);
+    }
+}
+module.exports = DefaultService;
 ```
