@@ -23,7 +23,7 @@ npm install node-cron
 ```
 
 ### Configure
-KsMf provides **cron** support through the subscription of events such as the **onInitConfig**, for more information see the [Events](https://github.com/ameksike/ksmf/wiki/Events) section.
+KsMf provides **cron** support through the subscription of events such as the **onInitConfig**, for more information see the [Events](https://github.com/ameksike/ksmf/wiki/Events) section, in this case, an entry from the cron wrapper must be added to the helper list.
 ```json
 {
     "development": {
