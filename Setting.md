@@ -20,12 +20,9 @@ Configuration example for a core environment
         "port": 3031,
         "host": "localhost",
         "protocol": "http",
-        "log": 1,
+        "log": 3,
         "module": {
-            "load": [
-                "demo",
-                "app"
-            ]
+            "load": [ "demo", "app" ]
         },
         "route": {
             "/": {
@@ -36,15 +33,14 @@ Configuration example for a core environment
             }
         },
         "event": {
-            "onInitConfig": ["dao.wrapper"],
+            "onInitConfig": ["dao.wrapper", "cron"],
             "onInitModules": ["dao.wrapper"],
-            "onLoadModule": ["dao.wrapper"]
         },
         "helper": {
-            "sequelize": {
+            "cron": {
                 "name": "ksmf",
                 "type": "lib",
-                "namespace": "dao.Sequelize",
+                "namespace": "task.Cron",
                 "dependency": {
                     "helper": "helper"
                 }
