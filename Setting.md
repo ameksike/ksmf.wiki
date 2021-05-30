@@ -14,7 +14,7 @@ The framework configuration is divided into two main files
 + **helper:** objects list for inversion of control (IoC), see [KsDp / IoC](https://github.com/ameksike/ksdp/wiki/Integration-IoC)
 + **module:** options related to modules, such is the case of the load property that defines the list of modules to load 
 
-Configuration example for a core environment 
+Configuration example for a single environment in core config file
 ```json
 {
         "port": 3031,
