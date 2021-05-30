@@ -26,38 +26,34 @@ npm install node-cron
 ```json
 {
     "development": {
-        "port": 3031,
+        "port": 3030,
         "host": "localhost",
         "protocol": "http",
-        "log": 1,
+        "log": 3,
         "module": {
-            "load": [
-                "app",
-                {
-                    "name": "ksmf",
-                    "type": "lib",
-                    "namespace": "task.Cron"
-                }
-            ]
+            "load": [ "app" ]
         },
-        "route": {
-            "/": {
-                "method": "get",
-                "module": "app",
-                "controller": "DefaultController",
-                "action": "home"
+        "event": {
+            "onInitConfig": [ "cron" ]
+        },
+        "helper": {
+            "cron": {
+                "name": "ksmf",
+                "type": "lib",
+                "namespace": "task.Cron",
+                "dependency": {
+                    "helper": "helper"
+                }
             }
         },
-        "event": { },
-        "helper": { },
         "cron": [
             {
                 "env": "SCHEDULE_RETRIVE_DATA",
-                "value": "0/1 * * * *",
+                "value": "* * * * *",
                 "target": {
                     "type": "action",
-                    "module": "etl",
-                    "name": "LoginService",
+                    "module": "app",
+                    "name": "DefaultService",
                     "action": "dailyProcessing"
                 }
             }
