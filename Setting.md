@@ -50,7 +50,7 @@ Configuration example for a core environment
 ```
 
 ### Config.json
-Configuration options of this type are highly dependent on the domain of the particular solution to be developed. 
+This configuration file is optional and configuration options of this type are highly dependent on the domain of the particular solution to be developed. 
 
 ### Complete example of configuration with 3 environments
 
