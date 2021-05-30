@@ -107,3 +107,9 @@ class DefaultService {
 }
 module.exports = DefaultService;
 ```
+This event receives by parameter a configuration object which is composed of the following properties:
+onInitConfig
++ envid: String; environment identifier: development, production, test, etc
++ env: Object; group all environment variables 
++ srv: Object; groups all the configuration variables of the kernel of the system located in the file *[PROJECT_PATH]/cfg/core.json* 
++ app: Object; groups all the configuration variables of the kernel of the app located in the file *[PROJECT_PATH]/cfg/config.json* 
