@@ -113,4 +113,45 @@ module.exports = [
 ]
 ```
 
+example of a controller implementation for forest **[PROJECT_PATH]/src/forest/controller/DefaultController.js** 
+```js
+const KsMf = require('ksmf');
+
+class DefaultController extends KsMf.app.Controller {
+
+    init() {
+        this.srv = this.helper.get({
+            name: 'PersonService',
+            path: 'service',
+            module: 'etl',
+            options: {
+                opt: this.opt
+            },
+            dependency: {
+                dao: 'dao'
+            }
+        });
+    }
+
+    async getExtraData(req, res, next) {
+        const ids = req.body.data.attributes.ids;
+
+        const result = await this.srv.select(ids);
+
+        res.json({ success: 'OK', result  });
+    }
+
+    async setAge(req, res, next) {
+        const ids = req.body.data.attributes.ids;
+        const age = req.body.data.attributes.values.age;
+
+        const list = await this.srv.update(ids, { age });
+
+        res.json({ success: 'OK' });
+    }
+
+}
+
+module.exports = DepositController;
+```
 
