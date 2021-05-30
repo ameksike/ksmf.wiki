@@ -49,16 +49,50 @@ KsMf provides **cron** support through the subscription of events such as the **
         },
         "cron": [
             {
-                "env": "SCHEDULE_RETRIVE_DATA",
-                "value": "* * * * *",
-                "target": {
-                    "type": "action",
-                    "module": "app",
-                    "name": "DefaultService",
-                    "action": "dailyProcessing"
-                }
-            }
+		"env": "SCHEDULE_RETRIVE_DATA_DAILY",
+		"value": "* * */1 * *",
+		"target": {
+			"type": "action",
+			"module": "app",
+			"name": "DefaultService",
+			"action": "dailyProcessing"
+		}
+	   },
+           {
+		"value": "* * * */1 *",
+		"target": {
+			"type": "action",
+			"module": "app",
+			"name": "DefaultService",
+			"action": "monthlyProcessing"
+		}
+	   }
         ]
     }
 }
+```
+
+notice how a new entry called cron is added in the general configuration of the environment, the config prototype is similar to the snippet shown below:  
+```
+"cron": [
+	{
+		"env": "SCHEDULE_RETRIVE_DATA_DAILY",
+		"value": "* * */1 * *",
+		"target": {
+			"type": "action",
+			"module": "app",
+			"name": "DefaultService",
+			"action": "dailyProcessing"
+		}
+	},
+        {
+		"value": "* * * */1 *",
+		"target": {
+			"type": "action",
+			"module": "app",
+			"name": "DefaultService",
+			"action": "monthlyProcessing"
+		}
+	}
+]
 ```
