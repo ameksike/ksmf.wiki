@@ -25,7 +25,11 @@ $ npm install --save tedious # Microsoft SQL Server
 ```
 
 Example of configuring the DAO lib using Sequelize as a base
+
 ```
+[PROJECT_PATH]/cfg/core.json
+```
+```json
 {
     "development": {
         "port": 3030,
@@ -113,8 +117,10 @@ const result = await model.destroy({
 
 For more information on the use of Sequelize see the following [link](https://sequelize.org/master/manual/model-basics.html).
 
-Another important aspect is that in the case of data access, application-level configurations are required, these configurations are stored in a separate file located in _[PROJECT_PATH]/cfg/config.json_, Below is an example for the use of the Postgre SQL database:
-
+Another important aspect is that in the case of data access, application-level configurations are required, these configurations are stored in a separate file located in _config.json_, Below is an example for the use of the Postgre SQL database:
+```
+[PROJECT_PATH]/cfg/config.json
+```
 ```json
 {
     "development": {
