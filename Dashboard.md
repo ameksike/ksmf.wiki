@@ -99,15 +99,15 @@ file containing the list of forest routes **[PROJECT_PATH]/src/forest/config/rou
 ```js
 module.exports = [
     {
-        route: "/forest/actions/deposit/extradata",
-        controller: 'DepositController',
+        route: "/forest/actions/person/extradata",
+        controller: 'DefaultController',
         action: 'getExtraData',
         method: 'post'
     },
     {
-        route: '/forest/actions/deposit/confirmed',
-        controller: 'DepositController',
-        action: 'setConfirmedFraud',
+        route: '/forest/actions/person/setAge',
+        controller: 'DefaultController',
+        action: 'setAge',
         method: 'post'
     }
 ]
