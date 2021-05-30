@@ -1,6 +1,61 @@
 ### Module design
 The design of a module can be as complex or simple as it is needed, all its parts are not mandatory, but it is required the main class of the module and at least one controller is required to respond to the requests, even the controllers can be avoid and the module itself responds to HTTP requests, although the latter option is not recommended.
 
+### App module with Controller
+The controllers must be the classes that are responsible for receiving client requests, processing parameters and giving a response. 
+```
++ [PROJECT_PATH]/
+|    + bin/
+|    + cfg/
+|    + src/
+|    |    +    app/
+|    |    |    -    index.js
+|    |    |    +    controller/
+|    |    |    |    -    DefaultController.js
+|    - package.json
+```
+
+Update the main class of the **app** module by redefining the **init** method and specifying the details of the route that the default controller will serve. 
+```js
+const KsMf = require('ksmf');
+class AppModule extends KsMf.app.Module {
+    init() {
+        this.routes = [
+            {
+                route: "/",
+                controller: 'DefaultController',
+                action: 'home',
+                method: 'get'
+            }
+        ];
+        super.init();
+    }
+}
+module.exports = AppModule;
+```
+
+Create a controller class with a prototype similar to the one shown below: 
+```js
+const KsMf = require('ksmf');
+class DefaultController extends KsMf.app.Controller {
+
+    home(req, res) {
+        res.end('Hello world from a Controller');
+    }
+
+}
+module.exports = DefaultController;
+```
+
+Run your server at:
+``` 
+npm start
+```
+
+Finally access from your web browser to the address: 
+``` 
+http://localhost:3030/ 
+```
 
 ### Common example of module definition
 
