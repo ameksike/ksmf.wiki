@@ -37,7 +37,7 @@ let's take a look inside the forest module you have created
 |    - index.js
 ```
 
-the main class of the module must have a definition similar to the code shown below
+the main class of the module must have a definition similar to the code shown below **[PROJECT_PATH]/src/forest/index.js** 
 ```js
 const KsMf = require('ksmf');
 const Liana = require('forest-express-sequelize');
@@ -75,3 +75,42 @@ class ForestModule extends KsMf.app.Module {
 }
 module.exports = ForestModule;
 ```
+
+example of customizing forest models **[PROJECT_PATH]/src/forest/model/Person.js** 
+```js
+const { collection } = require('forest-express-sequelize');
+collection('Person', {
+  actions: [
+    {
+      name: 'Get Extra Data',
+      endpoint: "/forest/actions/person/extradata",
+    },
+    {
+      name: 'Set age',
+      endpoint: "/forest/actions/person/setAge",
+    }
+  ],
+  fields: [],
+  segments: [],
+});
+```
+
+file containing the list of forest routes **[PROJECT_PATH]/src/forest/config/routes.js** 
+```js
+module.exports = [
+    {
+        route: "/forest/actions/deposit/extradata",
+        controller: 'DepositController',
+        action: 'getExtraData',
+        method: 'post'
+    },
+    {
+        route: '/forest/actions/deposit/confirmed',
+        controller: 'DepositController',
+        action: 'setConfirmedFraud',
+        method: 'post'
+    }
+]
+```
+
+
