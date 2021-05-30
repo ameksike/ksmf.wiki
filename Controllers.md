@@ -45,7 +45,7 @@ module.exports = DefaultController;
 ```js
 const KsMf = require('ksmf');
 
-class Mod2Module extends KsMf.app.Module {
+class PersonModule extends KsMf.app.Module {
 
     initConfig() {
         this.routes.push({ route: this.prefix + '/register', controller: 'RegisterController' });
@@ -54,7 +54,7 @@ class Mod2Module extends KsMf.app.Module {
     }
 
 }
-module.exports = Mod2Module;
+module.exports = PersonModule;
 
 ```
 As in the previous example. to add a new controller, the *Module::initConfig* function must be redefined, specifying the path that responds to said controller. The *Module::prefix* property defines the prefix for the module routes but its use is not mandatory. By default each module defines the DefaultController controller, if you want to keep it you must call *super.initConfig()*
