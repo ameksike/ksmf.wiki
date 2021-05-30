@@ -96,7 +96,7 @@ notice how a new entry called cron is added in the general configuration of the 
 	}
 ]
 ```
-in this case it is a list of elements to be executed in time is obtained
+in this case a list of elements to be executed in time is obtained
 ```
 [
     {
