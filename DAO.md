@@ -120,7 +120,7 @@ Another important aspect is that in the case of data access, application-level c
     "development": {
         "port": "5432",
         "host": "127.0.0.1",
-        "database": "datawarehouse",
+        "database": "my_db_local",
         "username": "postgres",
         "password": "postgres",
         "dialect": "postgres",
