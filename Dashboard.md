@@ -21,6 +21,7 @@ npm install forest-express-mongoose
 |    + cfg/
 |    + src/
 |    |    +    app/
+|    |    +    person/
 |    |    +    forest/
 |    - package.json
 ```
