@@ -5,6 +5,16 @@ A data dashboard is an information management tool that visually tracks, analyze
 ### Forest Admin
 Forest Admin instantly provides all common admin tasks such as CRUD operations, simple chart rendering, user group management, and WYSIWYG interface editor. That’s what makes **Forest Admin** a quick and easy solution to get your admin interface started. For more information about Forest Admin see the following [link](https://docs.forestadmin.com/documentation/).
 
+in case of using Sequelize you must install:
+```
+npm install forest-express-sequelize
+```
+
+in case of using Mongoose you must install:
+```
+npm install forest-express-mongoose 
+```
+
 ```
 + [PROJECT_PATH]/
 |    + bin/
