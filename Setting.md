@@ -4,6 +4,15 @@ The framework configuration is divided into two main files
 
 **config.json** refers to the configuration elements at the application or business domain level and **core.json** groups the configuration elements at the system level. Each of these configurations is grouped by runtime environments. Usually there are 3 main environments: _development_, _production_ and _test_, but you can define as many as you need.
 
+### Core.json
++ **port:** web application server execution port 
++ **host:** web application server execution IP 
++ **protocol:** web application server execution protocol
++ **log:** log level status 
++ **route: ** list of objects route type, see [Routes](https://github.com/ameksike/ksmf/wiki/Routes) 
++ **event:** objects list subscribed to events, see [Events](https://github.com/ameksike/ksmf/wiki/Events)
++ **helper:** objects list for inversion of control (IoC), see [KsDp:IoC](https://github.com/ameksike/ksdp/wiki/Integration-IoC)
++ **module:** options related to modules, such is the case of the load property that defines the list of modules to load 
 
 ### Complete example of configuration with 3 environments
 
