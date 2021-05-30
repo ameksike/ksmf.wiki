@@ -123,7 +123,7 @@ class DefaultController extends KsMf.app.Controller {
         this.srv = this.helper.get({
             name: 'PersonService',
             path: 'service',
-            module: 'etl',
+            module: 'person',
             options: {
                 opt: this.opt
             },
