@@ -2,7 +2,7 @@ The framework configuration is divided into two main files
 + [PROJECT_PATH]/cfg/config.json
 + [PROJECT_PATH]/cfg/core.json
 
-**config.json** refers to the configuration elements at the application or business domain level and **core.json** groups the configuration elements at the system level.
+**config.json** refers to the configuration elements at the application or business domain level and **core.json** groups the configuration elements at the system level. Each of these configurations is grouped by runtime environments. Usually there are 3 main environments _development,production,test_ but you can define as many as you need.
 
 
 ### Complete example of configuration with 3 environments
