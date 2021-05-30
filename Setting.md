@@ -11,7 +11,7 @@ The framework configuration is divided into two main files
 + **log:** log level status 
 + **route: ** list of objects route type, see [Routes](https://github.com/ameksike/ksmf/wiki/Routes) 
 + **event:** objects list subscribed to events, see [Events](https://github.com/ameksike/ksmf/wiki/Events)
-+ **helper:** objects list for inversion of control (IoC), see [KsDp:IoC](https://github.com/ameksike/ksdp/wiki/Integration-IoC)
++ **helper:** objects list for inversion of control (IoC), see [KsDp / IoC](https://github.com/ameksike/ksdp/wiki/Integration-IoC)
 + **module:** options related to modules, such is the case of the load property that defines the list of modules to load 
 
 ### Complete example of configuration with 3 environments
