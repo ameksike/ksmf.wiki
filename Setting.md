@@ -14,6 +14,44 @@ The framework configuration is divided into two main files
 + **helper:** objects list for inversion of control (IoC), see [KsDp / IoC](https://github.com/ameksike/ksdp/wiki/Integration-IoC)
 + **module:** options related to modules, such is the case of the load property that defines the list of modules to load 
 
+Configuration example for a core environment 
+```json
+{
+        "port": 3031,
+        "host": "localhost",
+        "protocol": "http",
+        "log": 1,
+        "module": {
+            "load": [
+                "demo",
+                "app"
+            ]
+        },
+        "route": {
+            "/": {
+                "method": "get",
+                "module": "app",
+                "controller": "DefaultController",
+                "action": "home"
+            }
+        },
+        "event": {
+            "onInitConfig": ["dao.wrapper"],
+            "onInitModules": ["dao.wrapper"],
+            "onLoadModule": ["dao.wrapper"]
+        },
+        "helper": {
+            "sequelize": {
+                "name": "ksmf",
+                "type": "lib",
+                "namespace": "dao.Sequelize",
+                "dependency": {
+                    "helper": "helper"
+                }
+            },
+        }
+}
+```
 ### Complete example of configuration with 3 environments
 
 ``` [PROJECT_PATH]/cfg/config.json ```
