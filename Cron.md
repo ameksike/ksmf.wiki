@@ -96,3 +96,18 @@ notice how a new entry called cron is added in the general configuration of the 
 	}
 ]
 ```
+in this case a list of elements to be executed in time is obtained
+```
+[
+    {
+       target: Object; [REQUIRED]
+       value: String; [REQUIRED]
+       env: String;  [OPTIONAL]
+    }
+]
+```
++ target: represent an input to be loaded with the helper, generally it defines an action to be executed from a class belonging to a module, like services.
++ value: schedule value in Crontab format
++ env: if it is specified, it will look for an environment variable with the specified name that contains the *schedule value in Crontab format*
+
+
