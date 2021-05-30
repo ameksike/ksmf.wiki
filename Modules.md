@@ -67,6 +67,18 @@ module.exports = PersonModule;
 ```
 
 an example of the structure for the person module could be: 
+
+```
++ [PROJECT_PATH]/
+|    + bin/
+|    + cfg/
+|    + src/
+|    |    +    app/
+|    |    +    person/
+|    - package.json
+```
+
+if we go into the person module we could observe a structure like the following: 
 ```
 + person/
 |    + config/
@@ -81,14 +93,6 @@ an example of the structure for the person module could be:
 |    - index.js
 ```
 
-```
-+ [PROJECT_PATH]/
-|    + bin/
-|    + cfg/
-|    + src/
-|    |    +    app/
-|    |    +    person/
-|    - package.json
 
 A slightly more complex design could be similar to the image shown below: 
 ![Screenshot](https://github.com/ameksike/ksmf/raw/main/doc/module.svg)
