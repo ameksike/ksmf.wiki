@@ -2,6 +2,9 @@ The framework configuration is divided into two main files
 + [PROJECT_PATH]/cfg/config.json
 + [PROJECT_PATH]/cfg/core.json
 
+**config.json** refers to the configuration elements at the application or business domain level and instead **core.json** groups the configuration elements at the system level.
+
+
 ### Complete example of configuration with 3 environments
 
 ``` [PROJECT_PATH]/cfg/config.json ```
