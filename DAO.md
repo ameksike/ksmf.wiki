@@ -149,3 +149,43 @@ Another important aspect is that in the case of data access, application-level c
     }
 }
 ```
+
+The command line interface can be improved by adding the following to the package.json file:
+```json
+{
+  "name": "demo.app",
+  "version": "1.0.0",
+  "description": "my demo app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./bin/server.js",
+    "dev": "nodemon ./bin/server.js",
+
+    "test": "jest",
+    "test:match": "jest -t",
+
+    "db:migrate": "npx sequelize-cli db:migrate",
+    "db:migrate:undo": "npx sequelize-cli db:migrate:undo",
+    "db:migrate:status": "npx sequelize-cli db:migrate:status",
+    "db:migrate:generate": "npx sequelize-cli migration:generate --name",
+    "db:migration:generate": "npx sequelize-cli migration:generate --name",
+
+    "heroku-postbuild": "node_modules/.bin/sequelize db:migrate"
+  },
+  "keywords": [
+    "shorter"
+  ],
+  "author": "KsMf Team",
+  "license": "ISC",
+  "dependencies": {
+    "ksmf": "^1.0.37"
+  },
+  "devDependencies": {
+    "jest": "^26.6.3",
+    "nodemon": "^2.0.7",
+    "sqlite3": "^5.0.2",
+    "supertest": "^6.1.3"
+  }
+}
+
+``` 
