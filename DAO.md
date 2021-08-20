@@ -188,8 +188,8 @@ The command line interface can be improved by adding the following to the **[PRO
     "supertest": "^6.1.3"
   }
 }
-
 ``` 
+These commands represent simple shortcuts to the sequelize-cli tool, for more information see the following [link](https://github.com/sequelize/cli#documentation). 
 
 ### Sequelize migrations
 Just like you use version control systems such as Git to manage changes in your source code, you can use migrations to keep track of changes to the database. With migrations you can transfer your existing database into another state and vice versa: Those state transitions are saved in migration files, which describe how to get to the new state and how to revert the changes in order to get back to the old state. For more information access the following [link ](https://sequelize.org/master/manual/migrations.html)
