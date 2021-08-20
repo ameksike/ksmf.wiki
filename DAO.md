@@ -202,7 +202,12 @@ The command line interface can be improved by adding the following to the **[PRO
 ``` 
 These commands represent simple shortcuts to the *sequelize-cli* tool, for more information see the following [link](https://github.com/sequelize/cli#documentation). 
 
-### Sequelize migrations
+### Models
+Models are the essence of Sequelize. A model is an abstraction that represents a table in your database. In Sequelize, it is a class that extends Model. The model tells Sequelize several things about the entity it represents, such as the name of the table in the database and which columns it has (and their data types). A model in Sequelize has a name. This name does not have to be the same name of the table it represents in the database. Usually, models have singular names (such as User) while tables have pluralized names (such as Users), although this is fully configurable. For more information access the following [link ](https://sequelize.org/master/manual/model-basics.html)
+
+
+
+### Migrations
 Just like you use version control systems such as Git to manage changes in your source code, you can use migrations to keep track of changes to the database. With migrations you can transfer your existing database into another state and vice versa: Those state transitions are saved in migration files, which describe how to get to the new state and how to revert the changes in order to get back to the old state. For more information access the following [link ](https://sequelize.org/master/manual/migrations.html)
 
 KsMf offers useful functions that allow you to modify the database, in this case there are the **addColumn** and **removeColumn** functions, which unlike the native functions of Sequelize, these verify if they exist or not avoiding throwing an error, see example below 
