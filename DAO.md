@@ -151,6 +151,17 @@ Another important aspect is that in the case of data access, application-level c
 ```
 
 ### CLI for Sequelize 
+
+Make sure you have [Sequelize](https://sequelize.org/) installed. Then install the Sequelize CLI to be used in your project with
+```
+npm install --save-dev sequelize-cli
+```
+
+And then you should be able to run the CLI with
+```
+npx sequelize --help
+```
+
 The command line interface can be improved by adding the following to the **[PROJECT_PATH]/package.json** file in scripts section:
 ```json
 {
