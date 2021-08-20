@@ -7,6 +7,11 @@ npm init -y
 
 The above command creates a dependency management file named ```[PROJECT_PATH] /package.json```, then proceed to create the main subdirectories of your project: bin, cfg, src. 
 
+Run the following command:
+```
+npm install ksmf
+```
+
 It is recommended to create a first module in the **src** directory, it is usually called **app** or **home**. 
 ```
 + [PROJECT_PATH]/
