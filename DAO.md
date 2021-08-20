@@ -150,7 +150,7 @@ Another important aspect is that in the case of data access, application-level c
 }
 ```
 
-The command line interface can be improved by adding the following to the package.json file:
+The command line interface can be improved by adding the following to the **[PROJECT_PATH]/package.json** file:
 ```json
 {
   "name": "demo.app",
