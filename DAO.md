@@ -150,6 +150,7 @@ Another important aspect is that in the case of data access, application-level c
 }
 ```
 
+### CLI for Sequelize 
 The command line interface can be improved by adding the following to the **[PROJECT_PATH]/package.json** file in scripts section:
 ```json
 {
@@ -189,3 +190,24 @@ The command line interface can be improved by adding the following to the **[PRO
 }
 
 ``` 
+
+### Sequelize migrations
+Just like you use version control systems such as Git to manage changes in your source code, you can use migrations to keep track of changes to the database. With migrations you can transfer your existing database into another state and vice versa: Those state transitions are saved in migration files, which describe how to get to the new state and how to revert the changes in order to get back to the old state. For more information access the following [link ](https://sequelize.org/master/manual/migrations.html)
+
+KsMf offers useful functions that allow you to modify the database, in this case there are the **addColumn** and **removeColumn** functions, which unlike the native functions of Sequelize, these verify if they exist or not avoiding throwing an error, see example below ```[PROJECT_PATH]/db/migrations/20210820153551-add.js```
+```js
+'use strict';
+const { addColumn, removeColumn } = require('ksmf').dao.Sequelize;
+module.exports = {
+  up: async (queryInterface, Sequelize) => {
+    return addColumn(queryInterface, Sequelize, 'persons', 'demo', { 
+      type: Sequelize.STRING, 
+      allowNull: true 
+    });
+  },
+
+  down: async (queryInterface, Sequelize) => {
+    return removeColumn(queryInterface, 'persons', 'demo');
+  }
+};
+```
