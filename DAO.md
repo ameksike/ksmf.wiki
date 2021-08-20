@@ -210,7 +210,7 @@ module.exports = {
 };
 ```
 
-allowing it to be modified in this way in order to add a field called url to the Person table 
+Allowing it to be modified in this way in order to add a field called _demo _to the _Person _table: 
 
 ```js
 'use strict';
