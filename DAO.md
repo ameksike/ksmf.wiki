@@ -205,7 +205,29 @@ These commands represent simple shortcuts to the *sequelize-cli* tool, for more 
 ### Models
 Models are the essence of Sequelize. A model is an abstraction that represents a table in your database. In Sequelize, it is a class that extends Model. The model tells Sequelize several things about the entity it represents, such as the name of the table in the database and which columns it has (and their data types). A model in Sequelize has a name. This name does not have to be the same name of the table it represents in the database. Usually, models have singular names (such as User) while tables have pluralized names (such as Users), although this is fully configurable. For more information access the following [link ](https://sequelize.org/master/manual/model-basics.html)
 
-
+```
++ bin/
++ cfg/
+|    - config.json
+|    - core.json
++ src/
+|    + app/
+|    |    + controller/
+|    |    + service/
+|    |    + model/
+|    |    |    - Person.js
+|    |    |    - Address.js
+|    |    - index.js
++ db/
+|    + migrations/
+|    |    - 20210820021134-create-company.js
+|    |    - 20210820021134-create-person.js
+|    |    - 20210820021134-create-address.js
+|    + models/
+|    |    - Company.js
+- package.json
+```
+Note that in a typical project you can have the models centralized in the directory *'db/models/'* as well as the migrations in *'db/migrations/'* or have the models organized by each module in the directory *'src/[module-name]/model/'* as is the case of the app module in the previous example. 
 
 ### Migrations
 Just like you use version control systems such as Git to manage changes in your source code, you can use migrations to keep track of changes to the database. With migrations you can transfer your existing database into another state and vice versa: Those state transitions are saved in migration files, which describe how to get to the new state and how to revert the changes in order to get back to the old state. For more information access the following [link ](https://sequelize.org/master/manual/migrations.html)
