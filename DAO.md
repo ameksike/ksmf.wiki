@@ -229,6 +229,31 @@ Models are the essence of Sequelize. A model is an abstraction that represents a
 ```
 Note that in a typical project you can have the models centralized in the directory *'db/models/'* as well as the migrations in *'db/migrations/'* or have the models organized by each module in the directory *'src/[module-name]/model/'* as is the case of the app module in the previous example. 
 
+```js
+'use strict';
+const { Model } = require('sequelize');
+module.exports = (sequelize, DataTypes) => {
+  class Person extends Model {
+    static associate(models) {
+      // define association here
+    }
+  };
+  Person.init({
+    source: DataTypes.STRING,
+    base: DataTypes.STRING,
+    state: DataTypes.INTEGER,
+    type: { type: DataTypes.INTEGER, defaultValue: 1 },
+    ownerId: DataTypes.UUID,
+    createdAt: DataTypes.DATE,
+  }, {
+    sequelize,
+    modelName: 'person',
+  });
+  return Person;
+};
+```
+
+
 ### Migrations
 Just like you use version control systems such as Git to manage changes in your source code, you can use migrations to keep track of changes to the database. With migrations you can transfer your existing database into another state and vice versa: Those state transitions are saved in migration files, which describe how to get to the new state and how to revert the changes in order to get back to the old state. For more information access the following [link ](https://sequelize.org/master/manual/migrations.html)
 
