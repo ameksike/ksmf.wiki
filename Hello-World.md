@@ -1,3 +1,12 @@
+To create our first example, the first thing to do should be to create the root directory of the project in [PROJECT_PATH], with the name that you consider most appropriate. 
+
+Run the following command: 
+```
+npm init -y
+```
+
+The above command creates a dependency management file named ```[PROJECT_PATH] /package.json```, then proceed to create the main subdirectories of your project: bin, cfg, src. 
+
 It is recommended to create a first module in the **src** directory, it is usually called **app** or **home**. 
 ```
 + [PROJECT_PATH]/
