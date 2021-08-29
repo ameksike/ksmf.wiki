@@ -31,7 +31,15 @@ class PersonModule extends KsMf.app.Module {
                 route: "/api/person/",
                 controller: 'PersonController',
                 action: 'insert',
-                method: 'post'
+                method: 'post',
+                middleware: {
+                    insert: [(req, res, next) => {
+                        const auth = this.helper.get('auth');
+                        if (auth) {
+                            auth.apikey(req, res, next);
+                        }
+                    }]
+                }
             }
         ];
     }
