@@ -1,6 +1,8 @@
 Routing refers to how an application’s endpoints (URIs) respond to client requests. For an introduction to routing, .
 Routing refers to determining how an application responds to a client request to a particular endpoint, which is a URI (or path) and a specific HTTP request method (GET, POST, PUT, and so on). For an introduction to routing see [basic routing](https://expressjs.com/en/starter/basic-routing.html).
 
+The routes are defined from the main interface of the module definition, through a property called **'routes'**, which consists of a list of routes. 
+
 ### REST
 ```
 -----------------------------------------------------
@@ -16,6 +18,7 @@ Routing refers to determining how an application responds to a client request to
  -----------------------------------------------------
 ```
 
+### Example
 ```js
 const KsMf = require('ksmf');
 class PersonModule extends KsMf.app.Module {
