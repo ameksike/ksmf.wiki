@@ -62,7 +62,7 @@ POST https://my.domain.com/api/person
 
 PersonController::insert(req, res, next);
 ``` 
-for a better understanding of this topic see the [module](https://github.com/ameksike/ksmf/wiki/Modules) section.
+Notice how a middleware is defined in the last route, for a better understanding of this topic see [middleware](https://github.com/ameksike/ksmf/wiki/Middleware) and [module](https://github.com/ameksike/ksmf/wiki/Modules) sections.
 
 ### REST
 To simplify the handling of requests in the routing process itself, the KsMf framework provides the REST type controller which brings a predefined route model and in correspondence with the REST specification. 
