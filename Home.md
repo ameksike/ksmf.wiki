@@ -24,4 +24,4 @@
 8. [Dashboard](https://github.com/ameksike/ksmf/wiki/Dashboard)
 9. [Middleware](https://github.com/ameksike/ksmf/wiki/Middleware)
 
-This is a project example that is based on this framework: [API.Heroku](https://github.com/ameksike/api.heroku) 
+This is a project example that is based on this framework: [API.Heroku](https://github.com/ameksike/api.heroku), and in case of developing a REST API, it is recommended to evaluate the deployment of your service through libraries such as [KsWc](https://github.com/ameksike/kswc/wiki).  
