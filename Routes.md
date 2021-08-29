@@ -7,7 +7,7 @@ The routes are defined from the main interface of the module definition, through
 - **controller:** string data type, defines the name of the controller class that implements the action that responds to the 'path' property, see [controllers](https://github.com/ameksike/ksmf/wiki/Controllers) section. 
 - **action:** string data type, defines the name of the function within the controller class that responds to the url defined in the 'path' property 
 - **method:** string data type, defines type of action, usually matches the HTTP request method (get, post, put, delete, options), although there is also 'all' that applies to any HTTP method, as well as the value 'rest' that defines the classic behavior of a controller of type REST allowing to omit the rest of the options.
-- **middleware:** 
+- **middleware:** object data type, where each index must coincide with the action of the controller and the value of each index corresponds to a list of middleware functions, for a better understanding see the [middleware](https://github.com/ameksike/ksmf/wiki/Middleware) section. 
 
 ### REST
 ```
