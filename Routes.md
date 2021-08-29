@@ -9,6 +9,30 @@ The routes are defined from the main interface of the module definition, through
 - **method:** string data type, defines type of action, usually matches the HTTP request method (get, post, put, delete, options), although there is also 'all' that applies to any HTTP method, as well as the value 'rest' that defines the classic behavior of a controller of type REST allowing to omit the rest of the options.
 - **middleware:** object data type, where each index must coincide with the action of the controller and the value of each index corresponds to a list of middleware functions, for a better understanding see the [middleware](https://github.com/ameksike/ksmf/wiki/Middleware) section. 
 
+```js
+const KsMf = require('ksmf');
+class PersonModule extends KsMf.app.Module {
+
+    initConfig() {
+        this.routes = [
+            {
+                route: "/api/:id",
+                controller: 'PersonController',
+                action: 'select',
+                method: 'get'
+            },
+            {
+                route: "/api/",
+                controller: 'PersonController',
+                action: 'insert',
+                method: 'post'
+            }
+        ];
+    }
+}
+module.exports = PersonModule ;
+```
+
 ### REST
 ```
 -----------------------------------------------------
