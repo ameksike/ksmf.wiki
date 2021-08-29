@@ -15,3 +15,34 @@ Routing refers to determining how an application responds to a client request to
  DELETE   /prefix/resource        Controller::clean
  -----------------------------------------------------
 ```
+
+```js
+const KsMf = require('ksmf');
+class PersonModule extends KsMf.app.Module {
+
+    initConfig() {
+        this.routes = [
+            {
+                route: "/:id",
+                controller: 'ShorterController',
+                action: 'redirect',
+                method: 'all'
+            },
+            {
+                route: "/api" + this.prefix,
+                controller: 'UrlController',
+                method: 'rest',
+                middleware: {
+                    global: [(req, res, next) => {
+                        const auth = this.helper.get('auth');
+                        if (auth) {
+                            auth.apikey(req, res, next);
+                        }
+                    }]
+                }
+            }
+        ];
+    }
+}
+module.exports = PersonModule ;
+```
