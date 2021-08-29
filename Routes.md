@@ -46,3 +46,5 @@ class PersonModule extends KsMf.app.Module {
 }
 module.exports = PersonModule ;
 ```
+
+See the sections on [controllers ](https://github.com/ameksike/ksmf/wiki/Controllers) and [middleware](https://github.com/ameksike/ksmf/wiki/Middleware). 
