@@ -1,6 +1,7 @@
 Routing refers to how an application’s endpoints (URIs) respond to client requests. For an introduction to routing, .
 Routing refers to determining how an application responds to a client request to a particular endpoint, which is a URI (or path) and a specific HTTP request method (GET, POST, PUT, and so on). For an introduction to routing see [basic routing](https://expressjs.com/en/starter/basic-routing.html).
 
+### Module
 The routes are defined from the main interface of the module definition, through a property called **'routes'**, which consists of a list of routes, each of this routes is defined as an object whose properties are described below:
 
 - **route:** string data type, defines the url to which a controller and an action are associated.
@@ -53,8 +54,10 @@ POST https://my.domain.com/api/person
 
 PersonController::insert(req, res, next);
 ``` 
+for a better understanding of this topic see the [module](https://github.com/ameksike/ksmf/wiki/Modules) section.
 
 ### REST
+To simplify the handling of requests in the routing process itself, the KsMf framework provides the REST type controller which brings a predefined route model and in correspondence with the REST specification. 
 ```
 -----------------------------------------------------
  METHOD | URL PATH             | CONTROLLER ACTION
@@ -68,8 +71,7 @@ PersonController::insert(req, res, next);
  DELETE   /prefix/resource        Controller::clean
  -----------------------------------------------------
 ```
-
-### Example
+an example of how to register such a controller would be: 
 ```js
 const KsMf = require('ksmf');
 class PersonModule extends KsMf.app.Module {
@@ -77,14 +79,8 @@ class PersonModule extends KsMf.app.Module {
     initConfig() {
         this.routes = [
             {
-                route: "/:id",
-                controller: 'ShorterController',
-                action: 'redirect',
-                method: 'all'
-            },
-            {
                 route: "/api" + this.prefix,
-                controller: 'UrlController',
+                controller: 'DefaultController',
                 method: 'rest',
                 middleware: {
                     global: [(req, res, next) => {
