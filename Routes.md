@@ -105,4 +105,4 @@ class PersonModule extends KsMf.app.Module {
 module.exports = PersonModule ;
 ```
 
-See the sections on [controllers ](https://github.com/ameksike/ksmf/wiki/Controllers) and [middleware](https://github.com/ameksike/ksmf/wiki/Middleware). 
+See the sections on [controllers ](https://github.com/ameksike/ksmf/wiki/Controllers) and [middleware](https://github.com/ameksike/ksmf/wiki/Middleware). In case of developing a REST API, it is recommended to evaluate the deployment of your service through libraries such as [KsWc](https://github.com/ameksike/kswc/wiki). 
