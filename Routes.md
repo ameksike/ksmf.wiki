@@ -16,13 +16,18 @@ class PersonModule extends KsMf.app.Module {
     initConfig() {
         this.routes = [
             {
-                route: "/api/:id",
+                route: "/api/person",
+                controller: 'PersonController',
+                action: 'list',
+                method: 'get'
+            },{
+                route: "/api/person/:id",
                 controller: 'PersonController',
                 action: 'select',
                 method: 'get'
             },
             {
-                route: "/api/",
+                route: "/api/person/",
                 controller: 'PersonController',
                 action: 'insert',
                 method: 'post'
@@ -32,6 +37,22 @@ class PersonModule extends KsMf.app.Module {
 }
 module.exports = PersonModule ;
 ```
+In the previous example, three routes are registered and associated with actions of a controller named PersonController:
+```
+GET https://my.domain.com/api/person
+
+PersonController::list(req, res, next);
+``` 
+```
+GET https://my.domain.com/api/person/125
+
+PersonController::select(req, res, next);
+``` 
+```
+POST https://my.domain.com/api/person
+
+PersonController::insert(req, res, next);
+``` 
 
 ### REST
 ```
