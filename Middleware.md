@@ -8,15 +8,24 @@ The **middleware** property is an object where each index is made up of an array
 ```
 these indexes must match the controller functions that are associated with the routes defined in the module. In case you want to associate a group of middlewares to all actions, use the indexed index called **global**.  
 
+```js
+this.middleware.global.push((req, res, next) => {
+	const auth = this.helper.get('auth');
+	if (auth) {
+		auth.apikey(req, res, next);
+	}
+});
 ```
-middleware.global
-middleware.list
-middleware.select
-middleware.insert
-middleware.update
-middleware.delete
-middleware.option
-middleware.clean
+
+In the case of REST type controllers, a set of indices are also defined automatically that correspond to the functions that are defined in two controllers, observe the example shown below: 
+```js
+this.middleware.list.push((req, res, next) => next());
+this.middleware.select.push((req, res, next) => next());
+this.middleware.insert.push((req, res, next) => next());
+this.middleware.update.push((req, res, next) => next());
+this.middleware.delete.push((req, res, next) => next());
+this.middleware.option.push((req, res, next) => next());
+this.middleware.clean.push((req, res, next) => next());
 ```
 
 From the interface of the module you can define the specific middlewares of each controller from the configuration of the routes 
