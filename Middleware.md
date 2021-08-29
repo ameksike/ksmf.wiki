@@ -40,6 +40,7 @@ const KsMf = require('ksmf');
 class PersonModule extends KsMf.app.Module {
 
     initConfig() {
+        this.middleware.list.push((req, res, next) => next());
         this.routes = [
             {
                 route: "/api" + this.prefix,
