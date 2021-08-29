@@ -19,13 +19,19 @@ this.middleware.global.push((req, res, next) => {
 
 In the case of REST type controllers, a set of indices are also defined automatically that correspond to the functions that are defined in two controllers, observe the example shown below: 
 ```js
-this.middleware.list.push((req, res, next) => next());
-this.middleware.select.push((req, res, next) => next());
-this.middleware.insert.push((req, res, next) => next());
-this.middleware.update.push((req, res, next) => next());
-this.middleware.delete.push((req, res, next) => next());
-this.middleware.option.push((req, res, next) => next());
-this.middleware.clean.push((req, res, next) => next());
+const KsMf = require('ksmf');
+class PersonModule extends KsMf.app.Module {
+    initConfig() {
+        this.middleware.list.push((req, res, next) => next());
+        this.middleware.select.push((req, res, next) => next());
+        this.middleware.insert.push((req, res, next) => next());
+        this.middleware.update.push((req, res, next) => next());
+        this.middleware.delete.push((req, res, next) => next());
+        this.middleware.option.push((req, res, next) => next());
+        this.middleware.clean.push((req, res, next) => next());
+    }
+}
+module.exports = PersonModule;
 ```
 
 From the interface of the module you can define the specific middlewares of each controller from the configuration of the routes 
