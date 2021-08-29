@@ -33,7 +33,8 @@ class PersonModule extends KsMf.app.Module {
 }
 module.exports = PersonModule;
 ```
-In any of the cases described above, these middlewares would apply to all the module's controllers, however it is also possible from the interface of the module you can define the specific middlewares of each controller from the configuration of the routes 
+In any of the cases described above, these middlewares would be applied to all the module's controllers, however it is also possible from the module interface to define the specific middlewares of each controller, it is possible from the configuration of the routes: 
+ 
 ```js
 const KsMf = require('ksmf');
 class PersonModule extends KsMf.app.Module {
