@@ -65,7 +65,7 @@ PersonController::insert(req, res, next);
 Notice how a middleware is defined in the last route, for a better understanding of this topic see [middleware](https://github.com/ameksike/ksmf/wiki/Middleware) and [module](https://github.com/ameksike/ksmf/wiki/Modules) sections.
 
 ### REST
-To simplify the handling of requests in the routing process itself, the KsMf framework provides the REST type controller which brings a predefined route model and in correspondence with the REST specification. 
+To simplify the handling of requests in the routing process itself, the KsMf framework provides the [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) type controller which brings a predefined route model and in correspondence with the REST specification. 
 ```
 -----------------------------------------------------
  METHOD | URL PATH             | CONTROLLER ACTION
