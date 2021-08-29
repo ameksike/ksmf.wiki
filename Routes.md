@@ -3,10 +3,10 @@ Routing refers to determining how an application responds to a client request to
 
 The routes are defined from the main interface of the module definition, through a property called **'routes'**, which consists of a list of routes, each of this routes is defined as an object whose properties are described below:
 
-- **route:** 
-- **controller:**
-- **action:**
-- **method:**
+- **route:** string data type, defines the url to which a controller and an action are associated.
+- **controller:** string data type, defines the name of the controller class that implements the action that responds to the 'path' property. 
+- **action:** string data type, defines the name of the function within the controller class that responds to the url defined in the 'path' property 
+- **method:** string data type, defines type of action, usually matches the HTTP request method (get, post, put, delete, options), although there is also 'all' that applies to any HTTP method, as well as the value 'rest' that defines the classic behavior of a controller of type REST allowing to omit the rest of the options.
 - **middleware:** 
 
 ### REST
