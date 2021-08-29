@@ -63,3 +63,21 @@ In the previous example a middleware is specified that intercepts all requests t
 
 ### Controller
 
+In the controllers it is specified similar to how the middlewares are defined in the module 
+```js
+const KsMf = require('ksmf');
+class PersonController extends KsMf.app.Controller {
+
+    init() {
+        this.middleware.list.push((req, res, next) => next());
+        this.middleware.select.push((req, res, next) => next());
+        this.middleware.insert.push((req, res, next) => next());
+        this.middleware.update.push((req, res, next) => next());
+        this.middleware.delete.push((req, res, next) => next());
+        this.middleware.option.push((req, res, next) => next());
+        this.middleware.clean.push((req, res, next) => next());
+    }	
+}
+module.exports = PersonController;
+```
+Note that the middleware specified in the specific controller will be overwritten if it is defined in the 'routes' property of the module, so the middleware implemented from the controller will never be executed.
