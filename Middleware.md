@@ -82,3 +82,30 @@ class PersonController extends KsMf.app.Controller {
 module.exports = PersonController;
 ```
 Note that the middleware specified in the specific controller will be overwritten if it is defined in the 'routes' property of the module, so the middleware implemented from the controller will never be executed.
+
+### App
+in case it is required to associate a middleware at the global web server level, it can be done from the module, as shown below: 
+```js
+const KsMf = require('ksmf');
+const Liana = require('forest-express-sequelize');
+const path = require('path');
+
+class ForestModule extends KsMf.app.Module {
+
+    async initApp() {
+        const dao = this.helper.get('dao');
+        const app = this.helper.get('app').web;
+        const env = this.helper.get('app').cfg.env;
+
+        app.use(await Liana.init({
+            envSecret: env.FOREST_ENV_SECRET,
+            authSecret: env.FOREST_AUTH_SECRET,
+            objectMapping: dao.manager,
+            connections: { default: dao.driver },
+            configDir: path.join(__dirname, './model')
+        }));
+    }
+}
+module.exports = ForestModule;
+```
+see the complete example in the [dashboard](https://github.com/ameksike/ksmf/wiki/Dashboard) section where an integration is made with ForestAdmin. 
