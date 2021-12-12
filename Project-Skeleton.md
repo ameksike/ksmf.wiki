@@ -1,3 +1,4 @@
+This is a common structure for a KsMf project:
 
 ```
 + bin/
