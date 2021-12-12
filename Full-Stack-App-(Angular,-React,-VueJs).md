@@ -1,5 +1,4 @@
-# KsMf skeleton Full Stack Web App
-This application prototype offers a general structure that allows you to create full stack projects. Note that a full stack application is one that contains both code that runs in web browsers with Graphical User Interfaces (GUI), and code that runs on the server to implement business logic.
+In order to facilitate the creation of projects with the KsMf framework, its development team provides a public project template, which can be used as a base for creating applications, which can be accessed from the following [link](https://github.com/ameksike/ksmf-skeleton-web). This application prototype offers a general structure that allows you to create full stack projects. Note that a full stack application is one that contains both code that runs in web browsers with Graphical User Interfaces (GUI), and code that runs on the server to implement business logic.
 
 - The code that is executed in web browsers to implement interaction with users through graphical interfaces, generally uses framweworks and libraries such as [Angular](https://angular.io/docs), [React](https://en.reactjs.org/docs/getting-started.html), [VueJs](https://vuejs.org/v2/guide/), [Bootstrap](https://getbootstrap.com/docs/5.1/getting-started/introduction/), etc.
 
