@@ -1,4 +1,4 @@
-This is a common structure for a KsMf project:
+This is a common structure for a KsMf API project:
 
 ```
 + bin/
