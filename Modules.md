@@ -132,7 +132,6 @@ The modules have a property called '**opt**' which contains the configuration da
     SESSIONNAME: 'Console',
     TMP: '/tmp',
     URL_TERMINAL: 'http://localhost:3005',
-    URL_TROPIPAY: 'https://tropipay-dev.herokuapp.com',
     USERDOMAIN: 'ksike-server',
     USERDOMAIN_ROAMINGPROFILE: 'ksike-server',
     USERNAME: 'ksmf',
