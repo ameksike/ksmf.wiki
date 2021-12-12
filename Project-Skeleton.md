@@ -44,3 +44,36 @@ This is a common structure for a KsMf WEB API project:
 * **cfg:** it contain the configurations files, config.json for app configurations and core.json for framework, see section: [Setting](https://github.com/ameksike/ksmf/wiki/Setting).
 * **src:** would be the source code that is grouped by modules, where the app should be the main module although this is not mandatory. Each module has a main file that responds to the actions of the module, this is composed as required by controllers, services, models, etc, see section: [Modules](https://github.com/ameksike/ksmf/wiki/Modules).
 * **db:** it contain the models and migrations, it is not mandatory, see section: [DAO](https://github.com/ameksike/ksmf/wiki/DAO).
+
+### Full Stack App Skeleton
+```
+- client 
+|	+ build
+|	+ public
+|	+ src
+|	- package.json
+|	- README.md
+- server	
+|	+ bin/
+|	|    - server.js
+|	+ cfg/
+|	|    - config.json
+|	|    - core.json
+|	+ src/
+|	|    + app/
+| 	|    |    + controller/
+|	|    |    |    - DefaultController.js
+|	|    |    |    - DefaultController.spec.js
+|	|    |    + service/
+|	|    |    + model/
+|	|    |    - index.js
+|	|    + mod1/
+|	|    + mod2/
+|	+ db/
+|	|    + migrations/
+|	|    + models/
+- package.json
+- .env
+- .gitignore
+- README.md
+```
