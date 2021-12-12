@@ -1,3 +1,4 @@
+## WEB API
 This is a common structure for a KsMf WEB API project:
 
 ```
@@ -45,7 +46,8 @@ This is a common structure for a KsMf WEB API project:
 * **src:** would be the source code that is grouped by modules, where the app should be the main module although this is not mandatory. Each module has a main file that responds to the actions of the module, this is composed as required by controllers, services, models, etc, see section: [Modules](https://github.com/ameksike/ksmf/wiki/Modules).
 * **db:** it contain the models and migrations, it is not mandatory, see section: [DAO](https://github.com/ameksike/ksmf/wiki/DAO).
 
-### Full Stack App Skeleton
+## Full Stack App
+This is a common structure for a KsMf WEB Full Stack App:
 ```
 - client 
 |	+ build
@@ -77,3 +79,6 @@ This is a common structure for a KsMf WEB API project:
 - .gitignore
 - README.md
 ```
+### Description by directories
+* **client:** the client directory can contain an entire project created with technologies such as React, Angular or Vue.js.
+* **server:** the server directory contains a structure similar to the one described in the web API skeleton chapter.
