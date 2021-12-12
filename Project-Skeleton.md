@@ -80,5 +80,5 @@ This is a common structure for a KsMf WEB Full Stack App:
 - README.md
 ```
 ### Description by directories
-* **client:** the client directory can contain an entire project created with technologies such as React, Angular or Vue.js.
+* **client:** the client directory can contain an entire project created with technologies such as [React](https://en.reactjs.org/docs/getting-started.html), [Angular](https://angular.io/start) or [Vue.js](https://vuejs.org/v2/guide/).
 * **server:** the server directory contains a structure similar to the one described in the web API skeleton chapter.
