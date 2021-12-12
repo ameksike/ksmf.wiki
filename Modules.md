@@ -101,7 +101,7 @@ for more information on controllers see the section: **[Controllers](https://git
 
 ### Configuration
 The modules have a property called '**opt**' which contains the configuration data of the entire application, with a structure similar to the one shown below:
-```json
+```js
 {
   srv: {
     port: 3005,
