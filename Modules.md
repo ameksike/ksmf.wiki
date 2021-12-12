@@ -99,3 +99,51 @@ A slightly more complex design could be similar to the image shown below:
 
 for more information on controllers see the section: **[Controllers](https://github.com/ameksike/ksmf/wiki/Controllers)**, also you can see [Data Base](https://github.com/ameksike/ksmf/wiki/DAO) section.
 
+### Configuration
+The modules have a property called '**opt**' which contains the configuration data of the entire application, with a structure similar to the one shown below:
+```json
+{
+  srv: {
+    port: 3005,
+    host: 'localhost',
+    protocol: 'http',
+    public: '../client/build/',
+    static: '/',
+    log: 2,
+    module: {
+      load: [Array],
+      path: '/home/dev/myproject/src/'
+    },
+    event: {},
+    helper: { error: [Object], logger: [Object], 'logger.class': [Object] },
+    cors: []
+  },
+  cfg: { url: '', logging: true },
+  env: {
+    ALLUSERSPROFILE: '/home',
+    COMPUTERNAME: 'ksike-server',
+    HOME: 'home/dev',
+    HOMEPATH: '/home/dev',
+    NODE: '/bin/14.16/node',
+    PROCESSOR_ARCHITECTURE: 'AMD64',
+    PROCESSOR_IDENTIFIER: 'Intel64 Family 6 Model 60 Stepping 3, GenuineIntel',
+    PROCESSOR_LEVEL: '6',
+    PROCESSOR_REVISION: '3c03',
+    SESSIONNAME: 'Console',
+    TMP: '/tmp',
+    URL_TERMINAL: 'http://localhost:3005',
+    URL_TROPIPAY: 'https://tropipay-dev.herokuapp.com',
+    USERDOMAIN: 'ksike-server',
+    USERDOMAIN_ROAMINGPROFILE: 'ksike-server',
+    USERNAME: 'ksmf',
+    USERPROFILE: 'home/dev',
+  },
+  envid: 'development',
+  path: {
+    prj: '/home/dev/myproject/',
+    mod: '/home/dev/myproject/src/',
+    app: '/home/dev/myproject/src/app/'
+  },
+  name: 'app'
+}
+```
