@@ -4,11 +4,13 @@ Note that a proxy is a simple server between you and your intended host on the i
 
 ## Get started
 In our development package, we have templates that can be taken as a basis for the creation of this type of applications in a simple way.
+
 - git clone https://github.com/ameksike/ksmf-skeleton-proxy.git
-- mv ksmf-skeleton-proxy  my-proxy-server
+- mv ksmf-skeleton-proxy my-proxy-server
 - cd my-proxy-server
 - npm install
 - npm run dev
+
 For more information on this template, see the following link: [ksmf-skeleton-proxy](https://github.com/ameksike/ksmf-skeleton-proxy).
 
 
