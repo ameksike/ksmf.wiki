@@ -1,4 +1,4 @@
-With KsMf it is very easy to develop your own proxy server in the style of [Squid](http://www.squid-cache.org/)or similar, with the possibility to customize it to your needs and all the configuration options that you want. 
+With KsMf it is very easy to develop your own proxy server in the style of [Squid](http://www.squid-cache.org/) or similar, with the possibility to customize it to your needs and all the configuration options that you want. 
 
 Note that a proxy is a simple server between you and your intended host on the internet. There are mainly two types of proxy, Forward Proxy and Reverse Proxy.
 
