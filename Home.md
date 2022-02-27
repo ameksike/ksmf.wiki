@@ -22,7 +22,10 @@
 5. [Routes](https://github.com/ameksike/ksmf/wiki/Routes)
 6. [Events](https://github.com/ameksike/ksmf/wiki/Events)
 7. [Cron / Schedule](https://github.com/ameksike/ksmf/wiki/Cron)
-8. [Dashboard](https://github.com/ameksike/ksmf/wiki/Dashboard)
-9. [Middleware](https://github.com/ameksike/ksmf/wiki/Middleware)
+8. [Middleware](https://github.com/ameksike/ksmf/wiki/Middleware)
+
+### Applications
+1. [Dashboard](https://github.com/ameksike/ksmf/wiki/Dashboard)
+2. [Proxy Server](https://github.com/ameksike/ksmf/wiki/Proxy-Server)
 
 This is a project example that is based on this framework: [API.Heroku](https://github.com/ameksike/api.heroku), and in case of developing a REST API, it is recommended to evaluate the deployment of your service through libraries such as [KsWc](https://github.com/ameksike/kswc/wiki).  
