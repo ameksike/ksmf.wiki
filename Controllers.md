@@ -29,11 +29,11 @@ class DefaultController extends KsMf.app.Controller {
     }
 
     update(req, res, next) {
-        res.json({ "message": `REST API <${this.opt.name}> UPDATE, ID:${req.params.id}.` });
+        res.json({ "message": `REST API <${this.opt.name}> UPDATE, ID:${req.params.id}, name: ${req.body.name}.` });
     }
 
     insert(req, res, next) {
-        res.json({ "message": `REST API <${this.opt.name}> INSERT.` });
+        res.json({ "message": `REST API <${this.opt.name}> INSERT, name: ${req.body.name}.` });
     }
 }
 
