@@ -6,9 +6,7 @@ Like other architectural styles, REST has its guiding principles and constraints
 The six guiding principles or [constraints of the RESTful architecture](https://restfulapi.net/rest-architectural-constraints/) are:
 
 ### Uniform Interface
-By applying the [principle of generality](https://www.d.umn.edu/~gshute/softeng/principles.html) to the components interface, we can simplify the overall system architecture and improve the visibility of interactions.
-
-Multiple architectural constraints help in obtaining a uniform interface and guiding the behavior of components.
+By applying the [principle of generality](https://www.d.umn.edu/~gshute/softeng/principles.html) to the components interface, we can simplify the overall system architecture and improve the visibility of interactions. Multiple architectural constraints help in obtaining a uniform interface and guiding the behavior of components.
 
 The following four constraints can achieve a uniform REST interface:
 
