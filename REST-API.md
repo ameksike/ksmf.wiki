@@ -2,6 +2,8 @@ REST is an acronym for Representational State Transfer and an architectural styl
 
 Like other architectural styles, REST has its guiding principles and constraints. These principles must be satisfied if a service interface needs to be referred to as RESTful.
 
+Ksike provide an easy way to create REST API services through a preconfigured skeleton project, for more information access to this link [KsMf REST API Project](https://github.com/ameksike/ksmf-skeleton-rest).
+
 ## Guiding Principles of REST
 The six guiding principles or [constraints of the RESTful architecture](https://restfulapi.net/rest-architectural-constraints/) are:
 
