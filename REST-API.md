@@ -1,6 +1,4 @@
-REST is an acronym for Representational State Transfer and an architectural style for distributed hypermedia systems. Roy Fielding first presented it in 2000 in his famous [dissertation](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm).
-
-Like other architectural styles, REST has its guiding principles and constraints. These principles must be satisfied if a service interface needs to be referred to as RESTful.
+REST is an acronym for Representational State Transfer and an architectural style for distributed hypermedia systems. Roy Fielding first presented it in 2000 in his famous [dissertation](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm). Like other architectural styles, REST has its guiding principles and constraints. These principles must be satisfied if a service interface needs to be referred to as RESTful.
 
 Ksike provide an easy way to create REST API services through a preconfigured skeleton project, for more information access to this link [KsMf REST API Project](https://github.com/ameksike/ksmf-skeleton-rest).
 
