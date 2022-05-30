@@ -33,6 +33,8 @@ Below you can see the general structure of a full stack project:
 - **.gitignore:** The . gitignore file tells Git which files to ignore when committing your project to the GitHub repository. gitignore is located in the root directory of your repo. The .gitignore file itself is a plain text document.
 - **.env:** A . env file is a text file containing key value pairs of all the environment variables required by your application. This file is included with your project locally but not saved to source control so that you aren't putting potentially sensitive information at risk.
 
-## Angular skeleton App
-This framework provides a template to create web application based on [Angular](https://angular.io/) and [Angular Material](https://material.angular.io/) 
- easily. It implements an example where three main entities are managed: Users, Tags and Comments. For more information about this project, see [Angular skeleton App](https://github.com/ameksike/ksmf-skeleton-web-angular).
+## Skeleton App
+This framework provides different **Skeleton App** with the aim of speeding up the development of applications and facilitating it understanding. Note that, the term **Skeleton App** or **Boilerplate** refers to standardized text, copy, documents, methods, or procedures that may be used over again without making major changes to the original. A boilerplate is commonly used for efficiency and to increase standardization in the structure and language of software development.
+
+### Angular 
+This framework provides a template to easily create a web application based on [Angular](https://angular.io/) and [Angular Material](https://material.angular.io/). It implements an example where three main entities are managed: Users, Tags and Comments. For more information about this project, see [Angular skeleton App](https://github.com/ameksike/ksmf-skeleton-web-angular).
