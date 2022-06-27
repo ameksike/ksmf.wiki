@@ -40,6 +40,10 @@ class DefaultController extends KsMf.app.Controller {
 module.exports = DefaultController;
 ```
 
+### Request data
+- **POST/PUT:** for PUT and POST HTTP actions, you can get data from the request base on ``` req.body ``` as an object definition ```{ key : value }``` 
+- **GET:** for GET HTTP actions, you can get data from the request base on ``` req.query ``` as an object definition ```{ key : value }``` 
+- **PRETTIER:** for prettier URLs, you can get data from the request base on ``` req.params ``` as an object definition ```{ key : value }```
 
 ### Adding custom controllers from Module
 ```js
