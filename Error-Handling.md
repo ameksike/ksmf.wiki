@@ -4,7 +4,7 @@
 Error handling is done by using the KsMf event handling system.
 
 ## Error event subscription
-In the configuration file you must specify the onError event and define the necessary handler for it:
+In the configuration file, you must specify the onError event and define the necessary handler for it:
 
 ```project/cfg/core.json```
 ```json
@@ -42,7 +42,7 @@ In the configuration file you must specify the onError event and define the nece
 
 ## Implement Custom Error Handler
 
-For example, create a global file for the entire application that will implement the **onError** function. This function receives several parameters, among them you can find the detected **error** object as well as the request and response objects to control everything you want to interrupt the flow and give a response to the client.
+For example, create a global file for the entire application that will implement the **onError** function. This function receives several parameters, among them, you can find the detected **error** object as well as the request and response objects to control everything you want to interrupt the flow and give a response to the client.
 
 ```project/src/app/middleware/ErrorHandler.js```
 
