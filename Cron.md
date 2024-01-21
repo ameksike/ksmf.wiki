@@ -1,4 +1,4 @@
-Cron is a tool that allows you to execute something on a schedule. This is typically done using the cron syntax. We allow you to execute a function whenever your scheduled job triggers. We also allow you to execute a job external to the javascript process using child_process. Additionally, this library goes beyond the basic cron syntax and allows you to supply a Date object. This will be used as the trigger for your callback. Cron syntax is still an acceptable CronTime format. Although the Cron patterns supported here extend on the standard Unix format to support seconds digits, leaving it off will default to 0 and match the Unix behavior.
+Cron is a tool that allows you to execute something on a schedule. This is typically done using the cron syntax. We allow you to execute a function whenever your scheduled job triggers. We also allow you to execute a job external to the JavaScript process using a child process. Additionally, this library goes beyond the basic cron syntax and allows you to supply a Date object. This will be used as the trigger for your callback. Cron syntax is still an acceptable CronTime format. Although the Cron patterns supported here extend to the standard Unix format to support seconds digits, leaving it off will default to 0 and match the Unix behavior.
 
 ```
 # ┌───────────── minute (0 - 59)
@@ -12,11 +12,11 @@ Cron is a tool that allows you to execute something on a schedule. This is typic
 # * * * * * <command to execute>
 ```
 
-In order to facilitate the configuration you can use tools such as [Crontab Guru](https://crontab.guru/).
+In order to facilitate the configuration, you can use tools such as [Crontab Guru](https://crontab.guru/).
 
 
 ### Install 
-to use the cron component you must install the dependency named node-cron 
+to use the cron component, you must install the dependency named node-cron 
 
 ```
 npm install node-cron
@@ -72,7 +72,7 @@ KsMf provides **cron** support through the subscription of events such as the **
 }
 ```
 
-notice how a new entry called cron is added in the general configuration of the environment, the config prototype is similar to the snippet shown below:  
+Notice how a new entry called cron is added in the general configuration of the environment, the config prototype is similar to the snippet shown below:  
 ```
 "cron": [
 	{
@@ -96,7 +96,7 @@ notice how a new entry called cron is added in the general configuration of the 
 	}
 ]
 ```
-in this case a list of elements to be executed in time is obtained
+in this case, a list of elements to be executed in time is obtained
 ```
 [
     {
