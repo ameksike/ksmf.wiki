@@ -1,12 +1,12 @@
 ### Overview
-Middleware functions are functions that have access to the request object (req), the response object (res), and the next function in the application’s request-response cycle. The next function when it is invoked, executes the middleware succeeding the current middleware. For more information see the [middleware section](https://expressjs.com/en/guide/writing-middleware.html) of the express framework. In KsMf the middlewares are defined at two levels: **modules** and **controllers**, using the property called **middleware** as a reserved word for the framework. 
+Middleware functions are functions that have access to the request object (req), the response object (res), and the next function in the application’s request-response cycle. The next function, when it is invoked, executes the middleware succeeding the current middleware. For more information, see the [middleware section](https://expressjs.com/en/guide/writing-middleware.html) of the express framework. In KsMf the middlewares are defined at two levels: **modules** and **controllers**, using the property called **middleware** as a reserved word for the framework. 
 
 ### Module
 The **middleware** property is an object where each index is made up of an array of anonymous functions with the prototype:
 ```js
 (req, res, next) => {}
 ```
-these indexes must match the controller functions that are associated with the routes defined in the module. In case you want to associate a group of middlewares to all actions, use the indexed index called **global**.  
+These indexes must match the controller functions that are associated with the routes defined in the module. In case you want to associate a group of middlewares to all actions, use the indexed index called **global**.  
 
 ```js
 this.middleware.global.push((req, res, next) => {
@@ -64,7 +64,7 @@ In the previous example a middleware is specified that intercepts all requests t
 
 ### Controller
 
-In the controllers it is specified similar to how the middlewares are defined in the module 
+In the controllers, it is specified similar to how the middlewares are defined in the module 
 ```js
 const KsMf = require('ksmf');
 class PersonController extends KsMf.app.Controller {
@@ -108,4 +108,4 @@ class ForestModule extends KsMf.app.Module {
 }
 module.exports = ForestModule;
 ```
-see the complete example in the [dashboard](https://github.com/ameksike/ksmf/wiki/Dashboard) section where an integration is made with ForestAdmin. 
+See the complete example in the [dashboard](https://github.com/ameksike/ksmf/wiki/Dashboard) section where an integration is made with ForestAdmin. 
